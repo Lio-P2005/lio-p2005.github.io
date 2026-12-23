@@ -20,8 +20,8 @@
 <meta name="theme-color" content="#F5F3EF">
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="preload" href="{{ '/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-<script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script defer src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 {% if page.url == "/" %}<script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Lio Perez","url":"{{ '/' | absolute_url }}","jobTitle":"Étudiante en communication et création numérique","email":"mailto:{{ p.email }}"{% if p.linkedin and p.linkedin != empty %},"sameAs":["{{ p.linkedin }}"]{% endif %}}
 </script>{% endif %}
