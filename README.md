@@ -92,7 +92,6 @@ Une croix rouge apparaît à côté du dernier changement sur la page d'accueil 
 ## Ce qu'il reste à compléter
 
 - [ ] Ta photo
-- [ ] L'adresse de ton profil LinkedIn
 - [ ] Ton CV en PDF
 - [ ] L'Alsace en mouvement : les trois animations, ton rôle et le résultat
 - [ ] Le guide de la rentrée : les visuels du livret
