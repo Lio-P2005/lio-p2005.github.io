@@ -10,26 +10,26 @@ competences:
   - "InDesign et Canva Pro"
   - "Préparation à l’impression"
   - "Choix d’un prestataire"
-selection: 2   # place sur la page d’accueil, de 1 à 6
-couverture: 00-couverture.webp
+selection: 2
+couverture: /assets/projets/carte-de-visite-routens/00-couverture.webp
 galerie:
-  - image: 01-recto.webp
+  - image: /assets/projets/carte-de-visite-routens/01-recto.webp
     legende: "Recto"
     largeur: moitie
     taille: 1600x1047
-  - image: 02-verso.webp
+  - image: /assets/projets/carte-de-visite-routens/02-verso.webp
     legende: "Verso, version générique"
     largeur: moitie
     taille: 1600x1047
-  - image: 03-piste-photo.webp
+  - image: /assets/projets/carte-de-visite-routens/03-piste-photo.webp
     legende: "Piste écartée : la photo"
     largeur: moitie
     taille: 1600x915
-  - image: 04-piste-roue.webp
+  - image: /assets/projets/carte-de-visite-routens/04-piste-roue.webp
     legende: "Piste écartée : la roue"
     largeur: moitie
     taille: 1600x915
-  - image: 05-croquis.webp
+  - image: /assets/projets/carte-de-visite-routens/05-croquis.webp
     legende: "Croquis de départ"
     largeur: moitie
     taille: 1131x1600

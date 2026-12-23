@@ -11,32 +11,32 @@ competences:
   - "E-mailing avec Brevo"
   - "PrestaShop"
   - "Impression grand format"
-selection: 3   # place sur la page d’accueil, de 1 à 6
-couverture: 00-couverture.webp
-couverture_accueil: 02-devanture.webp
-cadrage: "50% 60%"   # partie de l’image à garder : gauche-droite, haut-bas
+selection: 3
+couverture: /assets/projets/black-november/00-couverture.webp
+couverture_accueil: /assets/projets/black-november/02-devanture.webp
+cadrage: "50% 60%"
 galerie:
-  - image: 02-devanture.webp
+  - image: /assets/projets/black-november/02-devanture.webp
     legende: "Affiches en vitrine"
     largeur: moitie
     taille: 1200x1600
-  - image: 04-magasin.webp
+  - image: /assets/projets/black-november/04-magasin.webp
     legende: "Affiche imprimée"
     largeur: moitie
     taille: 1200x1600
-  - image: 01-affiche.webp
+  - image: /assets/projets/black-november/01-affiche.webp
     legende: "Affiche principale"
     largeur: moitie
     taille: 1132x1600
-  - image: 06-croquis.webp
+  - image: /assets/projets/black-november/06-croquis.webp
     legende: "Premières recherches sur papier"
     largeur: moitie
     taille: 1131x1600
-  - image: 05-rayons.webp
+  - image: /assets/projets/black-november/05-rayons.webp
     legende: "Affiches de rayon"
     largeur: pleine
     taille: 1600x565
-  - image: 03-banniere.webp
+  - image: /assets/projets/black-november/03-banniere.webp
     legende: "Bannière web"
     largeur: moitie
     taille: 1000x600

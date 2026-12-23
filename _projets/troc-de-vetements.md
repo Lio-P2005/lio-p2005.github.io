@@ -10,25 +10,25 @@ competences:
   - "Affiche et signalétique"
   - "Vulgarisation"
   - "Prise de parole"
-couverture: 04-vetements.webp
+couverture: /assets/projets/troc-de-vetements/04-vetements.webp
 galerie:
-  - image: 01-affiche.webp
+  - image: /assets/projets/troc-de-vetements/01-affiche.webp
     legende: "Affiche de l’événement"
     largeur: pleine
     taille: 1600x1132
-  - image: 05-carte.webp
+  - image: /assets/projets/troc-de-vetements/05-carte.webp
     legende: "La carte à compléter"
     largeur: moitie
     taille: 1200x1600
-  - image: 03-consigne.webp
+  - image: /assets/projets/troc-de-vetements/03-consigne.webp
     legende: "La règle du jeu"
     largeur: moitie
     taille: 1200x1600
-  - image: 04-vetements.webp
+  - image: /assets/projets/troc-de-vetements/04-vetements.webp
     legende: "Les vêtements en papier"
     largeur: moitie
     taille: 1262x1600
-  - image: 02-affiche-imprimee.webp
+  - image: /assets/projets/troc-de-vetements/02-affiche-imprimee.webp
     legende: "L’affiche imprimée"
     largeur: moitie
     taille: 1600x1176

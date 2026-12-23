@@ -11,17 +11,17 @@ competences:
   - "Tournage et montage"
   - "Motion design"
   - "Relation client"
-couverture: 01-charte.webp
+couverture: /assets/projets/association-l-ilot/01-charte.webp
 galerie:
-  - image: 02-logo.webp
+  - image: /assets/projets/association-l-ilot/02-logo.webp
     legende: "Charte graphique, en cours de validation"
     largeur: pleine
     taille: 1600x1132
-  - image: 03-couleurs.webp
+  - image: /assets/projets/association-l-ilot/03-couleurs.webp
     legende: "Couleurs"
     largeur: moitie
     taille: 1600x1132
-  - image: 04-formes.webp
+  - image: /assets/projets/association-l-ilot/04-formes.webp
     legende: "Formes"
     largeur: moitie
     taille: 1600x1132

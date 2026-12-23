@@ -11,32 +11,32 @@ competences:
   - "Modèles Canva"
   - "Planification éditoriale"
   - "Transmission"
-selection: 4   # place sur la page d’accueil, de 1 à 6
-couverture: 00-couverture.webp
-couverture_accueil: 02-college-lycee.webp
-cadrage: "50% 0%"   # partie de l’image à garder : gauche-droite, haut-bas
+selection: 4
+couverture: /assets/projets/harmonisation-info-jeunes/00-couverture.webp
+couverture_accueil: /assets/projets/harmonisation-info-jeunes/02-college-lycee.webp
+cadrage: "50% 0%"
 galerie:
-  - image: 01-permanence.webp
+  - image: /assets/projets/harmonisation-info-jeunes/01-permanence.webp
     legende: "Permanence, en vert"
     largeur: tiers
     taille: 1281x1600
-  - image: 02-college-lycee.webp
+  - image: /assets/projets/harmonisation-info-jeunes/02-college-lycee.webp
     legende: "Collège et lycée, en mauve"
     largeur: tiers
     taille: 1281x1600
-  - image: 03-evenement.webp
+  - image: /assets/projets/harmonisation-info-jeunes/03-evenement.webp
     legende: "Événement, en bleu"
     largeur: tiers
     taille: 1281x1600
-  - image: 06-palette.webp
+  - image: /assets/projets/harmonisation-info-jeunes/06-palette.webp
     legende: "Palette de couleurs"
     largeur: pleine
     taille: 1600x661
-  - image: 04-gabarit.webp
+  - image: /assets/projets/harmonisation-info-jeunes/04-gabarit.webp
     legende: "Modèle à remplir"
     largeur: moitie
     taille: 1281x1600
-  - image: 05-croquis.webp
+  - image: /assets/projets/harmonisation-info-jeunes/05-croquis.webp
     legende: "Croquis préparatoire"
     largeur: moitie
     taille: 551x761

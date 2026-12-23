@@ -1,0 +1,283 @@
+# Formulaires de l'espace d'édition https://app.pagescms.org
+media:
+  - name: images
+    label: Images des projets
+    input: assets/projets
+    output: /assets/projets
+    extensions: [jpg, jpeg, png, webp, gif]
+    rename: safe
+    maxsize: 5MB
+  - name: photo
+    label: Ma photo
+    input: assets/photo
+    output: /assets/photo
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 5MB
+  - name: cv
+    label: Mon CV
+    input: assets/cv
+    output: /assets/cv
+    extensions: [pdf]
+    rename: safe
+    maxsize: 10MB
+  - name: certificats
+    label: Logos et justificatifs
+    input: assets/certifications
+    output: /assets/certifications
+    extensions: [jpg, jpeg, png, webp, svg, pdf]
+    rename: safe
+    maxsize: 5MB
+  - name: sons
+    label: Sons
+    input: assets/audio
+    output: /assets/audio
+    extensions: [mp3]
+    rename: safe
+    maxsize: 10MB
+
+settings:
+  content:
+    merge: true
+  config: false
+
+content:
+  - name: projets
+    label: Mes projets
+    type: collection
+    path: _projets
+    filename: "{primary}.md"
+    subfolders: false
+    create: { label: Ajouter un projet }
+    operations: { rename: false }
+    view:
+      primary: titre
+      fields: [titre, annee, ordre]
+      sort: [ordre, titre]
+      search: [titre, resume]
+      default: { sort: ordre, order: asc }
+    fields:
+      - name: titre
+        label: Titre
+        type: string
+        required: true
+      - name: resume
+        label: Courte description
+        type: text
+        required: true
+        description: Une ou deux phrases, visibles sous le titre.
+      - name: ordre
+        label: Place dans la page Projets
+        type: number
+        required: true
+        default: 16
+        description: 1 pour le premier, 2 pour le suivant, etc.
+      - name: selection
+        label: Place sur l'accueil
+        type: number
+        options: { min: 1, max: 6 }
+        description: De 1 à 6. Laisse vide si le projet ne doit pas être sur l'accueil.
+      - name: annee
+        label: Année
+        type: string
+        required: true
+      - name: cadre
+        label: Cadre
+        type: string
+        required: true
+        description: Par exemple « BUT MMI, projet fictif ».
+      - name: equipe
+        label: Équipe
+        type: string
+      - name: themes
+        label: Catégories
+        type: select
+        required: true
+        description: Elles servent aux filtres de la page Projets.
+        options:
+          multiple: true
+          values: [Communication, Graphisme, Audiovisuel, UX/UI, Web, Réseaux sociaux, Stratégie]
+      - name: competences
+        label: Compétences mobilisées
+        type: string
+        list: true
+      - name: couverture
+        label: Image de couverture
+        type: image
+        options: { media: images }
+        description: Sans image, le site affiche les mots de couverture ci-dessous.
+      - name: couverture_texte
+        label: Mots de couverture
+        type: string
+        list: { max: 2 }
+      - name: couverture_accueil
+        label: Autre image pour l'accueil
+        type: image
+        options: { media: images }
+        description: Facultatif. Laisse vide pour garder la même image.
+      - name: cadrage
+        label: Partie de l'image à garder
+        type: select
+        options:
+          placeholder: Le centre
+          values:
+            - { value: "0% 50%", label: La gauche }
+            - { value: "100% 50%", label: La droite }
+            - { value: "50% 0%", label: Le haut }
+            - { value: "50% 60%", label: Un peu plus bas que le centre }
+            - { value: "50% 100%", label: Le bas }
+      - name: body
+        label: Texte du projet
+        type: rich-text
+        options: { media: images }
+        description: Garde les titres Contexte et objectif, Mon rôle, Démarche et Résultat.
+      - name: galerie
+        label: Galerie
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{index}. {legende}" }
+        fields:
+          - name: image
+            label: Image
+            type: image
+            options: { media: images }
+          - name: legende
+            label: Légende
+            type: string
+          - name: largeur
+            label: Largeur
+            type: select
+            default: moitie
+            options:
+              values:
+                - { value: pleine, label: Toute la largeur }
+                - { value: moitie, label: La moitié }
+                - { value: tiers, label: Un tiers }
+          - name: taille
+            type: string
+            hidden: true
+      - name: a_venir
+        label: Visuels à venir
+        type: string
+        list: true
+        description: Chaque ligne affiche un encadré « Visuel à venir ». Retire la ligne quand le visuel est ajouté.
+      - name: video
+        label: Lien YouTube
+        type: string
+        description: Colle l'adresse de la vidéo.
+      - name: audio
+        label: Son
+        type: file
+        options: { media: sons }
+      - name: audio_titre
+        label: Titre du son
+        type: string
+      - name: mention
+        label: Petite mention en bas du texte
+        type: string
+
+  - name: profil
+    label: Coordonnées, photo et CV
+    type: file
+    path: _data/profil.yml
+    operations: false
+    fields:
+      - { name: prenom, label: Prénom, type: string, required: true }
+      - { name: nom, label: Nom, type: string, required: true }
+      - { name: accroche, label: Accroche, type: string, required: true }
+      - { name: intro, label: Introduction, type: text, required: true }
+      - { name: disponibilite, label: Disponibilité, type: string }
+      - { name: photo, label: Ma photo, type: image, options: { media: photo } }
+      - { name: cv, label: Mon CV en PDF, type: file, options: { media: cv } }
+      - { name: email, label: E-mail, type: string, required: true }
+      - { name: telephone, label: Téléphone affiché, type: string, required: true }
+      - { name: telephone_lien, label: Téléphone pour l'appel, type: string, required: true, description: "Le même numéro, sans espace, avec +33 à la place du premier 0." }
+      - { name: linkedin, label: Adresse LinkedIn, type: string }
+      - { name: ville, label: Ville, type: string }
+      - { name: description, label: Description pour Google, type: text }
+
+  - name: a_propos
+    label: À propos
+    type: file
+    path: _data/a_propos.yml
+    operations: false
+    fields:
+      - { name: titre, label: Titre, type: string, required: true }
+      - { name: paragraphes, label: Paragraphes, type: text, list: true }
+      - { name: interets_titre, label: Titre des centres d'intérêt, type: string }
+      - { name: interets, label: Centres d'intérêt, type: rich-text, options: { media: false } }
+
+  - name: textes
+    label: Accueil et titres
+    type: file
+    path: _data/textes.yml
+    operations: false
+    fields:
+      - name: accueil_visuels
+        label: Les trois images en haut de l'accueil
+        type: object
+        list: { min: 3, max: 3 }
+        fields:
+          - { name: image, label: Image, type: image, required: true, options: { media: images } }
+          - { name: description, label: Description de l'image, type: string, required: true }
+          - { name: projet, label: Projet ouvert au clic, type: reference, required: true, options: { collection: projets, label: "{titre}", search: titre } }
+          - name: format
+            label: Format
+            type: select
+            required: true
+            options:
+              values:
+                - { value: large, label: Large }
+                - { value: paysage, label: Paysage }
+                - { value: portrait, label: Portrait }
+      - { name: selection_titre, label: Titre de la sélection, type: string, required: true }
+      - { name: projets_intro, label: Phrase de la page Projets, type: text }
+      - { name: parcours_titre, label: Titre du parcours, type: string, required: true }
+      - { name: competences_titre, label: Titre des compétences, type: string, required: true }
+      - { name: contact_titre, label: Titre du contact, type: string, required: true }
+      - { name: contact_texte, label: Phrase du contact, type: text }
+
+  - name: parcours
+    label: Parcours
+    type: file
+    path: _data/parcours.yml
+    list: true
+    operations: false
+    fields:
+      - { name: annee, label: Année, type: string, required: true }
+      - { name: titre, label: Titre, type: string, required: true }
+      - { name: texte, label: Texte, type: text }
+      - { name: detour, label: C'est le détour de la ligne, type: boolean }
+
+  - name: competences
+    label: Compétences
+    type: file
+    path: _data/competences.yml
+    list: true
+    operations: false
+    fields:
+      - { name: famille, label: Famille, type: string, required: true }
+      - { name: outils, label: Outils, type: string, list: true }
+      - { name: note, label: Phrase d'explication, type: text }
+
+  - name: langues
+    label: Langues
+    type: file
+    path: _data/langues.yml
+    list: true
+    operations: false
+    fields:
+      - { name: langue, label: Langue, type: string, required: true }
+      - { name: niveau, label: Niveau, type: string }
+
+  - name: certifications
+    label: Certifications
+    type: file
+    path: _data/certifications.yml
+    list: true
+    operations: false
+    fields:
+      - { name: nom, label: Nom, type: string, required: true }
+      - { name: detail, label: Détail, type: string }
+      - { name: logo, label: Logo, type: image, options: { media: certificats, extensions: [jpg, jpeg, png, webp, svg] } }
+      - { name: justificatif, label: Justificatif, type: file, options: { media: certificats } }

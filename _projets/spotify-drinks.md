@@ -11,40 +11,40 @@ competences:
   - "Packaging"
   - "Concept de marque"
   - "Mise en situation"
-selection: 1   # place sur la page d’accueil, de 1 à 6
-couverture: 02-distributeur.webp
-couverture_accueil: 03-reseaux.webp
-cadrage: "0% 50%"   # partie de l’image à garder : gauche-droite, haut-bas
+selection: 1
+couverture: /assets/projets/spotify-drinks/02-distributeur.webp
+couverture_accueil: /assets/projets/spotify-drinks/03-reseaux.webp
+cadrage: "0% 50%"
 galerie:
-  - image: 01-ouverture.webp
+  - image: /assets/projets/spotify-drinks/01-ouverture.webp
     legende: "Ouverture du projet"
     largeur: pleine
     taille: 1600x900
-  - image: 04-tempo-tonic.webp
+  - image: /assets/projets/spotify-drinks/04-tempo-tonic.webp
     legende: "Tempo & Tonic"
     largeur: moitie
     taille: 1600x900
-  - image: 05-lofi-leaf.webp
+  - image: /assets/projets/spotify-drinks/05-lofi-leaf.webp
     legende: "Lofi & Leaf"
     largeur: moitie
     taille: 1600x900
-  - image: 06-slow-track.webp
+  - image: /assets/projets/spotify-drinks/06-slow-track.webp
     legende: "Slow Track"
     largeur: moitie
     taille: 1600x900
-  - image: 07-drop-the-bass.webp
+  - image: /assets/projets/spotify-drinks/07-drop-the-bass.webp
     legende: "Drop the Bass"
     largeur: moitie
     taille: 1600x900
-  - image: 08-shuffle-mix.webp
+  - image: /assets/projets/spotify-drinks/08-shuffle-mix.webp
     legende: "Shuffle Mix, la canette mystère"
     largeur: pleine
     taille: 1600x900
-  - image: 03-reseaux.webp
+  - image: /assets/projets/spotify-drinks/03-reseaux.webp
     legende: "Publications pour les réseaux sociaux"
     largeur: moitie
     taille: 1600x900
-  - image: 09-moodboard.webp
+  - image: /assets/projets/spotify-drinks/09-moodboard.webp
     legende: "Planche d’inspiration"
     largeur: moitie
     taille: 1600x900

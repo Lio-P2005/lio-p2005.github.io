@@ -11,8 +11,6 @@ competences:
   - "Écoute"
   - "Vidéo"
 couverture_texte: ["Dix questions", "sur un métier"]
-# Quand la vidéo est sur YouTube, enlève le # de la ligne suivante et remplace IDENTIFIANT
-# video: "https://www.youtube-nocookie.com/embed/IDENTIFIANT"
 a_venir:
   - "Vidéo de l’interview"
 ---

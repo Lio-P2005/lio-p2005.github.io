@@ -11,15 +11,15 @@ competences:
   - "Conception sonore"
   - "Concept créatif"
   - "Pitch"
-couverture: 01-carte-postale.webp
-audio: spot-radio-mademoiselle-pitch.mp3
+couverture: /assets/projets/spot-radio-mademoiselle-pitch/01-carte-postale.webp
+audio: /assets/audio/spot-radio-mademoiselle-pitch.mp3
 audio_titre: "Écouter le spot, 30 secondes"
 galerie:
-  - image: 01-carte-postale.webp
+  - image: /assets/projets/spot-radio-mademoiselle-pitch/01-carte-postale.webp
     legende: "Carte postale"
     largeur: pleine
     taille: 1600x1068
-  - image: 02-concept-board.webp
+  - image: /assets/projets/spot-radio-mademoiselle-pitch/02-concept-board.webp
     legende: "Concept board"
     largeur: pleine
     taille: 1600x1200

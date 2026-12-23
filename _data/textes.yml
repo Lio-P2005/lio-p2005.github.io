@@ -1,0 +1,19 @@
+accueil_visuels:
+  - image: /assets/projets/spotify-drinks/02-distributeur.webp
+    description: "Spotify Drinks : distributeur de canettes imaginé pour la marque"
+    projet: _projets/spotify-drinks.md
+    format: large
+  - image: /assets/projets/black-november/01-affiche.webp
+    description: "Black November : affiche pour les magasins Routens"
+    projet: _projets/black-november.md
+    format: portrait
+  - image: /assets/projets/culturos/01-mclocal.webp
+    description: "McLocal : campagne fictive autour d’un burger par région"
+    projet: _projets/culturos.md
+    format: paysage
+selection_titre: "Une sélection de projets"
+projets_intro: "Des stages, des commandes réelles et des projets d’école, menés en BTS Communication puis en BUT MMI."
+parcours_titre: "De Grenoble à Haguenau, avec un détour"
+competences_titre: "Ce que j’utilise au quotidien"
+contact_titre: "Un stage, un projet, une question ?"
+contact_texte: "Écrivez-moi, je serai ravie d’en parler."

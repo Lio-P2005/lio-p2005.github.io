@@ -11,26 +11,26 @@ competences:
   - "Scénarios automatisés"
   - "Mesure des résultats"
   - "WordPress et WooCommerce"
-couverture: 01-site.webp
-cadrage: "0% 50%"   # partie de l’image à garder : gauche-droite, haut-bas
+couverture: /assets/projets/caprice-de-chien/01-site.webp
+cadrage: "0% 50%"
 galerie:
-  - image: 01-site.webp
+  - image: /assets/projets/caprice-de-chien/01-site.webp
     legende: "La boutique en ligne"
     largeur: pleine
     taille: 1600x900
-  - image: 02-identite.webp
+  - image: /assets/projets/caprice-de-chien/02-identite.webp
     legende: "L’identité de la marque"
     largeur: pleine
     taille: 1600x900
-  - image: 03-newsletter.webp
+  - image: /assets/projets/caprice-de-chien/03-newsletter.webp
     legende: "Newsletter de lancement"
     largeur: pleine
     taille: 1600x900
-  - image: 04-bienvenue.webp
+  - image: /assets/projets/caprice-de-chien/04-bienvenue.webp
     legende: "E-mail de bienvenue"
     largeur: moitie
     taille: 1600x900
-  - image: 05-relance.webp
+  - image: /assets/projets/caprice-de-chien/05-relance.webp
     legende: "E-mail de relance"
     largeur: moitie
     taille: 1600x900

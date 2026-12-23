@@ -11,21 +11,21 @@ competences:
   - "Création de modèles"
   - "Montage vidéo"
   - "Suivi des résultats"
-couverture: 00-couverture.webp
+couverture: /assets/projets/reseaux-sociaux-bts/00-couverture.webp
 galerie:
-  - image: 01-publication.webp
+  - image: /assets/projets/reseaux-sociaux-bts/01-publication.webp
     legende: "Modèle de publication"
     largeur: moitie
     taille: 1600x1600
-  - image: 02-story.webp
+  - image: /assets/projets/reseaux-sociaux-bts/02-story.webp
     legende: "Modèle de story"
     largeur: tiers
     taille: 900x1600
-  - image: 03-video.webp
+  - image: /assets/projets/reseaux-sociaux-bts/03-video.webp
     legende: "Modèle pour la vidéo"
     largeur: pleine
     taille: 1600x900
-  - image: 04-persona.webp
+  - image: /assets/projets/reseaux-sociaux-bts/04-persona.webp
     legende: "Persona TikTok"
     largeur: moitie
     taille: 695x477

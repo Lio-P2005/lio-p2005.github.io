@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
 {% if page.url == "/" %}<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Lio Perez","url":"{{ '/' | absolute_url }}","jobTitle":"Étudiante en communication et création numérique","email":"mailto:{{ p.email }}"{% if p.linkedin != "" %},"sameAs":["{{ p.linkedin }}"]{% endif %}}
+{"@context":"https://schema.org","@type":"Person","name":"Lio Perez","url":"{{ '/' | absolute_url }}","jobTitle":"Étudiante en communication et création numérique","email":"mailto:{{ p.email }}"{% if p.linkedin and p.linkedin != empty %},"sameAs":["{{ p.linkedin }}"]{% endif %}}
 </script>{% endif %}
 </head>
 <body>

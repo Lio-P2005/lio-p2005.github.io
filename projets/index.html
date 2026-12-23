@@ -5,7 +5,7 @@ description: "Tous les projets de Lio Perez : communication, graphisme, réseaux
 ---
 <section class="cadre page-projets">
   <h1>Projets</h1>
-  <p class="chapeau">Des stages, des commandes réelles et des projets d’école, menés en BTS Communication puis en BUT MMI.</p>
+  <p class="chapeau">{{ site.data.textes.projets_intro }}</p>
   <div class="filtres" role="group" aria-label="Filtrer les projets" hidden>
     <button type="button" data-filtre="" aria-pressed="true">Tous</button>
     {% for f in site.data.filtres %}<button type="button" data-filtre="{{ f }}" aria-pressed="false">{{ f }}</button>{% endfor %}

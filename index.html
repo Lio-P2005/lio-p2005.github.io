@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign p = site.data.profil %}{% assign a = site.data.a_propos %}
+{% assign p = site.data.profil %}{% assign a = site.data.a_propos %}{% assign tx = site.data.textes %}
 <section class="hero cadre">
   <h1>{{ p.prenom }} {{ p.nom }}</h1>
   <div class="hero-texte">
@@ -12,9 +12,8 @@ layout: default
     </div>
   </div>
   <div class="planche">
-    <a href="{{ '/projets/spotify-drinks/' | relative_url }}" style="--r:1.7778"><img src="{{ '/assets/projets/spotify-drinks/02-distributeur.webp' | relative_url }}" width="1600" height="900" alt="Spotify Drinks : distributeur de canettes imaginé pour la marque" fetchpriority="high"></a>
-    <a href="{{ '/projets/black-november/' | relative_url }}" style="--r:.7071"><img src="{{ '/assets/projets/black-november/01-affiche.webp' | relative_url }}" width="1132" height="1600" alt="Black November : affiche pour les magasins Routens"></a>
-    <a href="{{ '/projets/culturos/' | relative_url }}" style="--r:1.5"><img src="{{ '/assets/projets/culturos/01-mclocal.webp' | relative_url }}" width="1600" height="1067" alt="McLocal : campagne fictive autour d'un burger par région"></a>
+    {% for v in tx.accueil_visuels %}{% case v.format %}{% when 'large' %}{% assign r = 1.7778 %}{% when 'portrait' %}{% assign r = 0.7071 %}{% else %}{% assign r = 1.5 %}{% endcase %}<a href="{{ v.projet | replace: '_projets/', '/projets/' | replace: '.md', '/' | relative_url }}" style="--r:{{ r }}"><img src="{{ v.image | relative_url }}" alt="{{ v.description | escape }}"{% if forloop.first %} fetchpriority="high"{% endif %}></a>
+    {% endfor %}
   </div>
 </section>
 
@@ -22,12 +21,11 @@ layout: default
   <div class="cadre">
     <div class="section-tete">
       <p class="mono">01 / Projets</p>
-      <h2>Une sélection de projets</h2>
+      <h2>{{ tx.selection_titre }}</h2>
       <a class="lien" href="{{ '/projets/' | relative_url }}">Voir les {{ site.projets | size }} projets</a>
     </div>
     <div class="selection">
-      {% assign choix = site.projets | where_exp: "x", "x.selection" | sort: "selection" %}
-      {% for pr in choix %}{% include projet-lien.html projet=pr large=true %}{% endfor %}
+      {% for i in (1..6) %}{% for pr in site.projets %}{% if pr.selection == i %}{% include projet-lien.html projet=pr large=true %}{% endif %}{% endfor %}{% endfor %}
     </div>
   </div>
 </section>
@@ -36,7 +34,7 @@ layout: default
   <div class="cadre a-propos">
     <div>
       <p class="mono">02 / À propos</p>
-      <div class="portrait">{% if p.photo != "" %}<img src="{{ '/assets/' | append: p.photo | relative_url }}" alt="Portrait de Lio Perez" loading="lazy">{% else %}<span class="mono">Photo à venir</span>{% endif %}</div>
+      <div class="portrait">{% if p.photo and p.photo != empty %}<img src="{% include chemin.html fichier=p.photo dossier='/assets/' %}" alt="Portrait de Lio Perez" loading="lazy">{% else %}<span class="mono">Photo à venir</span>{% endif %}</div>
     </div>
     <div class="recit">
       <h2>{{ a.titre }}</h2>
@@ -47,7 +45,7 @@ layout: default
 
 <section class="blanc" id="parcours">
   <div class="cadre">
-    <div class="section-tete"><p class="mono">03 / Parcours</p><h2>De Grenoble à Haguenau, avec un détour</h2></div>
+    <div class="section-tete"><p class="mono">03 / Parcours</p><h2>{{ tx.parcours_titre }}</h2></div>
     <div class="route">
       <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14H165C225 14 200 86 262 86H420C480 86 440 14 505 14H1000" /></svg>
       <ol>
@@ -59,9 +57,9 @@ layout: default
 
 <section id="competences">
   <div class="cadre">
-    <div class="section-tete"><p class="mono">04 / Compétences</p><h2>Ce que j’utilise au quotidien</h2></div>
+    <div class="section-tete"><p class="mono">04 / Compétences</p><h2>{{ tx.competences_titre }}</h2></div>
     <dl class="outils">
-      {% for f in site.data.competences %}<div><dt>{{ f.famille }}</dt><dd><ul>{% for o in f.outils %}<li>{{ o }}</li>{% endfor %}</ul>{% if f.note %}<p>{{ f.note }}</p>{% endif %}</dd></div>{% endfor %}
+      {% for f in site.data.competences %}<div><dt>{{ f.famille }}</dt><dd><ul>{% for o in f.outils %}<li>{{ o }}</li>{% endfor %}</ul>{% if f.note and f.note != empty %}<p>{{ f.note }}</p>{% endif %}</dd></div>{% endfor %}
     </dl>
     <div class="deux">
       <div id="langues">
@@ -71,8 +69,8 @@ layout: default
       <div id="certifications">
         <h3>Certifications</h3>
         <ul class="simple certifs">{% for c in site.data.certifications %}<li>
-          <strong>{% if c.logo != "" %}<img src="{{ '/assets/certifications/' | append: c.logo | relative_url }}" alt="" loading="lazy">{% endif %}{{ c.nom }}</strong>
-          <span>{{ c.detail }}{% if c.justificatif != "" %} <a class="lien" href="{{ '/assets/certifications/' | append: c.justificatif | relative_url }}">Voir le justificatif</a>{% endif %}</span></li>{% endfor %}</ul>
+          <strong>{% if c.logo and c.logo != empty %}<img src="{% include chemin.html fichier=c.logo dossier='/assets/certifications/' %}" alt="" loading="lazy">{% endif %}{{ c.nom }}</strong>
+          <span>{{ c.detail }}{% if c.justificatif and c.justificatif != empty %} <a class="lien" href="{% include chemin.html fichier=c.justificatif dossier='/assets/certifications/' %}">Voir le justificatif</a>{% endif %}</span></li>{% endfor %}</ul>
       </div>
     </div>
     <div class="interets"><h3>{{ a.interets_titre }}</h3><div>{{ a.interets | markdownify }}</div></div>

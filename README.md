@@ -2,16 +2,45 @@
 
 Site en ligne : https://lio-p2005.github.io
 
-Ce guide explique comment modifier le site sans savoir coder. Tout se fait sur github.com, dans ce dépôt.
+Ce guide explique comment modifier le site sans savoir coder.
+
+## Le plus simple : l'espace d'édition
+
+**https://app.pagescms.org/github/Lio-P2005/lio-p2005.github.io**
+
+Connecte-toi avec ton compte GitHub. Tu y trouves des formulaires :
+
+| Je veux… | J'ouvre… |
+|---|---|
+| Modifier un projet, ses textes ou sa galerie | **Mes projets**, puis le projet |
+| Ajouter un projet | **Mes projets**, puis **Ajouter un projet** |
+| Changer mes coordonnées, ma photo ou mon CV | **Coordonnées, photo et CV** |
+| Changer mon texte de présentation | **À propos** |
+| Changer les titres ou les trois images du haut | **Accueil et titres** |
+| Modifier mon parcours, mes outils, mes langues ou mes certifications | La rubrique du même nom |
+
+Pour enregistrer, clique sur **Save**. Le site se met à jour en une à deux minutes.
+
+Trois conseils :
+
+- Les images doivent faire moins de 5 Mo, en JPG, PNG ou WebP.
+- N'efface pas une image de la bibliothèque si un projet l'utilise encore.
+- Sur l'accueil, garde six projets numérotés de 1 à 6.
+
+La mise en page et les couleurs ne se changent pas ici : demande-les à Claude.
+
+L'outil s'appelle Pages CMS. L'édition est gratuite et son code est public. Pour lui retirer l'accès, ouvre https://github.com/settings/installations.
+
+---
+
+# Sans l'espace d'édition, directement sur GitHub
 
 ## La règle de base
 
 1. Ouvre le fichier à modifier.
 2. Clique sur le **crayon** en haut à droite.
-3. Change le texte **entre les guillemets**, sans toucher au mot placé avant les deux-points.
+3. Change le texte, sans toucher au mot placé avant les deux-points.
 4. Clique sur **Commit changes**, puis confirme.
-
-Le site se met à jour tout seul en une à deux minutes. Si tu ne vois pas le changement, recharge la page.
 
 Pour revenir en arrière, ouvre le fichier et clique sur **History** : toutes les anciennes versions y sont.
 
@@ -22,6 +51,7 @@ Pour revenir en arrière, ouvre le fichier et clique sur **History** : toutes le
 | Accroche, intro, e-mail, téléphone, LinkedIn, disponibilité, photo, CV | `_data/profil.yml` |
 | Texte « À propos » et centres d'intérêt | `_data/a_propos.yml` |
 | Parcours | `_data/parcours.yml` |
+| Titres et images de l'accueil | `_data/textes.yml` |
 | Compétences | `_data/competences.yml` |
 | Langues | `_data/langues.yml` |
 | Certifications | `_data/certifications.yml` |
@@ -51,7 +81,7 @@ Dans `_data/profil.yml`, colle l'adresse complète : `linkedin: "https://www.lin
 2. Dans `_projets/nom-du-projet.md`, ajoute ces lignes sous `galerie:` en gardant les mêmes espaces au début :
 
 ```
-  - image: 07-affiche.jpg
+  - image: /assets/projets/nom-du-projet/07-affiche.jpg
     legende: "Affiche finale"
     largeur: moitie
 ```
@@ -74,11 +104,10 @@ Pour supprimer un projet, ouvre son fichier et choisis **Delete file** dans le m
 ## Ajouter une vidéo
 
 1. Mets la vidéo sur YouTube, en mode « non répertorié » si tu veux.
-2. Copie son identifiant : ce sont les caractères après `watch?v=` dans l'adresse.
-3. Dans le fichier du projet, au-dessus de `galerie:` ou de `a_venir:`, ajoute :
+2. Dans le fichier du projet, au-dessus de `galerie:` ou de `a_venir:`, colle son adresse :
 
 ```
-video: "https://www.youtube-nocookie.com/embed/IDENTIFIANT"
+video: "https://www.youtube.com/watch?v=IDENTIFIANT"
 ```
 
 ## Ajouter une certification

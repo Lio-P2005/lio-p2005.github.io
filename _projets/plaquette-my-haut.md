@@ -11,23 +11,23 @@ competences:
   - "Concept créatif"
   - "Mise en page"
   - "Présentation au client"
-selection: 6   # place sur la page d’accueil, de 1 à 6
-couverture: 00-couverture.webp
-couverture_accueil: 02-interieur.webp
+selection: 6
+couverture: /assets/projets/plaquette-my-haut/00-couverture.webp
+couverture_accueil: /assets/projets/plaquette-my-haut/02-interieur.webp
 galerie:
-  - image: 01-exterieur.webp
+  - image: /assets/projets/plaquette-my-haut/01-exterieur.webp
     legende: "Extérieur de la plaquette"
     largeur: pleine
     taille: 1600x801
-  - image: 02-interieur.webp
+  - image: /assets/projets/plaquette-my-haut/02-interieur.webp
     legende: "Intérieur, une fois la mallette ouverte"
     largeur: pleine
     taille: 1600x801
-  - image: 03-concept.webp
+  - image: /assets/projets/plaquette-my-haut/03-concept.webp
     legende: "Le concept"
     largeur: moitie
     taille: 1600x900
-  - image: 04-parcours-de-lecture.webp
+  - image: /assets/projets/plaquette-my-haut/04-parcours-de-lecture.webp
     legende: "Le parcours de lecture"
     largeur: moitie
     taille: 1600x900

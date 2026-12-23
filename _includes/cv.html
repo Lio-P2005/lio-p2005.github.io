@@ -1,1 +1,1 @@
-{% assign p = site.data.profil %}{% if p.cv != "" %}<a href="{{ '/assets/cv/' | append: p.cv | relative_url }}" download>Télécharger mon CV</a>{% else %}<a href="mailto:{{ p.email }}?subject=Demande%20de%20CV">Demander mon CV</a>{% endif %}
+{% assign p = site.data.profil %}{% if p.cv and p.cv != empty %}<a href="{% include chemin.html fichier=p.cv dossier='/assets/cv/' %}" download>Télécharger mon CV</a>{% else %}<a href="mailto:{{ p.email }}?subject=Demande%20de%20CV">Demander mon CV</a>{% endif %}
