@@ -45,7 +45,7 @@ Les Culturos sont des exercices créatifs autour de la culture de la communicati
 
 ## Mon rôle
 
-J’ai participé à ces projets en équipe, de la recherche d’idées à la présentation.
+J’ai participé à ces projets seule ou en équipe, de la recherche d’idées à la présentation.
 
 ## Démarche
 
