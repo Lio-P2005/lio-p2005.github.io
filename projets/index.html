@@ -11,7 +11,7 @@ description: "Tous les projets de Lio Perez : communication, graphisme, réseaux
     {% for f in site.data.filtres %}<button type="button" data-filtre="{{ f }}" aria-pressed="false">{{ f }}</button>{% endfor %}
   </div>
   <p class="mono" id="compte" aria-live="polite">{{ site.projets | size }} projets</p>
-  <div class="grille">
+  <div class="catalogue">
     {% assign tous = site.projets | sort: "ordre" %}{% for pr in tous %}{% include projet-lien.html projet=pr %}{% endfor %}
   </div>
 </section>

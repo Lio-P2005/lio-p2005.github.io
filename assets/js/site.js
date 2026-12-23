@@ -7,7 +7,7 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape') menu.open 
 const filtres = document.querySelector('.filtres');
 if (filtres) {
   const boutons = [...filtres.querySelectorAll('button')];
-  const projets = [...document.querySelectorAll('.grille .projet')];
+  const projets = [...document.querySelectorAll('.catalogue .projet')];
   const compte = document.getElementById('compte');
   const appliquer = (filtre) => {
     let n = 0;

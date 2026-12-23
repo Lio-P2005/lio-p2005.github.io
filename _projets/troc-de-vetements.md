@@ -2,6 +2,8 @@
 titre: "Le voyage d’un jean"
 resume: "Une animation pour un troc de vêtements : retrouver, carte en main, la route parcourue par un jean avant d’arriver dans l’armoire."
 ordre: 7
+selection: 9
+couverture: /assets/projets/troc-de-vetements/vignette.webp
 annee: "2025"
 cadre: "Stage au Service Info Jeunes, Mission Locale, Aubenas"
 themes: [Communication, Graphisme]
@@ -10,28 +12,17 @@ competences:
   - "Affiche et signalétique"
   - "Vulgarisation"
   - "Prise de parole"
-couverture: /assets/projets/troc-de-vetements/04-vetements.webp
 galerie:
   - image: /assets/projets/troc-de-vetements/01-affiche.webp
     legende: "Affiche de l’événement"
-    largeur: pleine
-    taille: 1600x1132
   - image: /assets/projets/troc-de-vetements/05-carte.webp
     legende: "La carte à compléter"
-    largeur: moitie
-    taille: 1200x1600
   - image: /assets/projets/troc-de-vetements/03-consigne.webp
     legende: "La règle du jeu"
-    largeur: moitie
-    taille: 1200x1600
   - image: /assets/projets/troc-de-vetements/04-vetements.webp
     legende: "Les vêtements en papier"
-    largeur: moitie
-    taille: 1262x1600
   - image: /assets/projets/troc-de-vetements/02-affiche-imprimee.webp
     legende: "L’affiche imprimée"
-    largeur: moitie
-    taille: 1600x1176
 ---
 
 ## Contexte et objectif

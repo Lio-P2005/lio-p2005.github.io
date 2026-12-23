@@ -2,6 +2,8 @@
 titre: "La mallette de My Haut"
 resume: "Une plaquette qui s’ouvre comme une valise de comédien, pour présenter quatre spectacles aux programmateurs."
 ordre: 6
+selection: 6
+couverture: /assets/projets/plaquette-my-haut/vignette.webp
 annee: "2024"
 cadre: "BTS Communication, commande d’une compagnie de théâtre"
 equipe: "Équipe de trois"
@@ -11,26 +13,15 @@ competences:
   - "Concept créatif"
   - "Mise en page"
   - "Présentation au client"
-selection: 6
-couverture: /assets/projets/plaquette-my-haut/00-couverture.webp
-couverture_accueil: /assets/projets/plaquette-my-haut/02-interieur.webp
 galerie:
   - image: /assets/projets/plaquette-my-haut/01-exterieur.webp
     legende: "Extérieur de la plaquette"
-    largeur: pleine
-    taille: 1600x801
   - image: /assets/projets/plaquette-my-haut/02-interieur.webp
     legende: "Intérieur, une fois la mallette ouverte"
-    largeur: pleine
-    taille: 1600x801
   - image: /assets/projets/plaquette-my-haut/03-concept.webp
     legende: "Le concept"
-    largeur: moitie
-    taille: 1600x900
   - image: /assets/projets/plaquette-my-haut/04-parcours-de-lecture.webp
     legende: "Le parcours de lecture"
-    largeur: moitie
-    taille: 1600x900
 mention: "Les coordonnées personnelles visibles sur la plaquette ont été floutées."
 ---
 

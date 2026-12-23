@@ -4,11 +4,10 @@
     <p class="mono">05 / Contact</p>
     <h2>{{ site.data.textes.contact_titre }}</h2>
     <p class="contact-intro">{{ p.disponibilite }} {{ site.data.textes.contact_texte }}</p>
-    <a class="contact-mail" href="mailto:{{ p.email }}">{{ p.email | replace: "@", "<wbr>@" }}</a>
     <ul class="contact-liens">
       <li><span class="mono">Téléphone</span><a href="tel:{{ p.telephone_lien }}">{{ p.telephone }}</a></li>
       <li><span class="mono">LinkedIn</span>{% if p.linkedin and p.linkedin != empty %}<a href="{{ p.linkedin }}" rel="me noopener">Lio Perez</a>{% else %}<span>Lio Perez</span>{% endif %}</li>
-      <li><span class="mono">CV</span>{% include cv.html %}</li>
+      <li><span class="mono">E-mail</span><a href="mailto:{{ p.email }}">{{ p.email }}</a></li>
     </ul>
     <p class="mono pied">© {{ site.time | date: "%Y" }} Lio Perez, {{ p.ville }}</p>
   </div>

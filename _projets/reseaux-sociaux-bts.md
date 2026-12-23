@@ -2,6 +2,7 @@
 titre: "Les réseaux du BTS Com"
 resume: "Deux publics, deux tons : rassurer les parents sur Facebook, donner envie aux lycéens sur Instagram et TikTok."
 ordre: 13
+couverture: /assets/projets/reseaux-sociaux-bts/vignette.webp
 annee: "2024 – 2025"
 cadre: "BTS Communication, lycée Aristide Bergès"
 equipe: "En classe, puis en individuel"
@@ -11,24 +12,15 @@ competences:
   - "Création de modèles"
   - "Montage vidéo"
   - "Suivi des résultats"
-couverture: /assets/projets/reseaux-sociaux-bts/00-couverture.webp
 galerie:
   - image: /assets/projets/reseaux-sociaux-bts/01-publication.webp
     legende: "Modèle de publication"
-    largeur: moitie
-    taille: 1600x1600
   - image: /assets/projets/reseaux-sociaux-bts/02-story.webp
     legende: "Modèle de story"
-    largeur: tiers
-    taille: 900x1600
   - image: /assets/projets/reseaux-sociaux-bts/03-video.webp
     legende: "Modèle pour la vidéo"
-    largeur: pleine
-    taille: 1600x900
   - image: /assets/projets/reseaux-sociaux-bts/04-persona.webp
     legende: "Persona TikTok"
-    largeur: moitie
-    taille: 695x477
 ---
 
 ## Contexte et objectif

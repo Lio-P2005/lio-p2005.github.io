@@ -2,6 +2,8 @@
 titre: "Spotify Drinks"
 resume: "Et si chaque humeur musicale avait son goût ? Une extension de marque imaginée pour Spotify, de la canette au distributeur."
 ordre: 1
+selection: 1
+couverture: /assets/projets/spotify-drinks/vignette.webp
 annee: "2026"
 cadre: "BUT MMI, projet fictif"
 equipe: "Projet individuel"
@@ -11,43 +13,23 @@ competences:
   - "Packaging"
   - "Concept de marque"
   - "Mise en situation"
-selection: 1
-couverture: /assets/projets/spotify-drinks/02-distributeur.webp
-couverture_accueil: /assets/projets/spotify-drinks/03-reseaux.webp
-cadrage: "0% 50%"
 galerie:
   - image: /assets/projets/spotify-drinks/01-ouverture.webp
     legende: "Ouverture du projet"
-    largeur: pleine
-    taille: 1600x900
   - image: /assets/projets/spotify-drinks/04-tempo-tonic.webp
     legende: "Tempo & Tonic"
-    largeur: moitie
-    taille: 1600x900
   - image: /assets/projets/spotify-drinks/05-lofi-leaf.webp
     legende: "Lofi & Leaf"
-    largeur: moitie
-    taille: 1600x900
   - image: /assets/projets/spotify-drinks/06-slow-track.webp
     legende: "Slow Track"
-    largeur: moitie
-    taille: 1600x900
   - image: /assets/projets/spotify-drinks/07-drop-the-bass.webp
     legende: "Drop the Bass"
-    largeur: moitie
-    taille: 1600x900
   - image: /assets/projets/spotify-drinks/08-shuffle-mix.webp
     legende: "Shuffle Mix, la canette mystère"
-    largeur: pleine
-    taille: 1600x900
   - image: /assets/projets/spotify-drinks/03-reseaux.webp
     legende: "Publications pour les réseaux sociaux"
-    largeur: moitie
-    taille: 1600x900
   - image: /assets/projets/spotify-drinks/09-moodboard.webp
     legende: "Planche d’inspiration"
-    largeur: moitie
-    taille: 1600x900
 mention: "Projet d’école, sans lien avec la marque."
 ---
 

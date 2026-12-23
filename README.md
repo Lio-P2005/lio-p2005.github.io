@@ -14,9 +14,9 @@ Connecte-toi avec ton compte GitHub. Tu y trouves des formulaires :
 |---|---|
 | Modifier un projet, ses textes ou sa galerie | **Mes projets**, puis le projet |
 | Ajouter un projet | **Mes projets**, puis **Ajouter un projet** |
-| Changer mes coordonnées, ma photo ou mon CV | **Coordonnées, photo et CV** |
+| Changer mes coordonnées, ma photo ou le haut de l'accueil | **Coordonnées et photo** |
 | Changer mon texte de présentation | **À propos** |
-| Changer les titres ou les trois images du haut | **Accueil et titres** |
+| Changer les titres des parties | **Titres des parties** |
 | Modifier mon parcours, mes outils, mes langues ou mes certifications | La rubrique du même nom |
 
 Pour enregistrer, clique sur **Save**. Le site se met à jour en une à deux minutes.
@@ -25,7 +25,7 @@ Trois conseils :
 
 - Les images doivent faire moins de 5 Mo, en JPG, PNG ou WebP.
 - N'efface pas une image de la bibliothèque si un projet l'utilise encore.
-- Sur l'accueil, garde six projets numérotés de 1 à 6.
+- L'accueil montre jusqu'à dix projets, numérotés de 1 à 10. Une image de couverture au format paysage 4:3 rend mieux.
 
 La mise en page et les couleurs ne se changent pas ici : demande-les à Claude.
 
@@ -48,10 +48,10 @@ Pour revenir en arrière, ouvre le fichier et clique sur **History** : toutes le
 
 | Je veux changer… | J'ouvre… |
 |---|---|
-| Accroche, intro, e-mail, téléphone, LinkedIn, disponibilité, photo, CV | `_data/profil.yml` |
+| Accroche, intro, e-mail, téléphone, LinkedIn, disponibilité, photo | `_data/profil.yml` |
 | Texte « À propos » et centres d'intérêt | `_data/a_propos.yml` |
 | Parcours | `_data/parcours.yml` |
-| Titres et images de l'accueil | `_data/textes.yml` |
+| Titres des parties | `_data/textes.yml` |
 | Compétences | `_data/competences.yml` |
 | Langues | `_data/langues.yml` |
 | Certifications | `_data/certifications.yml` |
@@ -63,13 +63,6 @@ Pour revenir en arrière, ouvre le fichier et clique sur **History** : toutes le
 
 1. Ouvre le dossier `assets`, puis **Add file** et **Upload files**. Dépose ta photo, idéalement verticale et de moins de 500 Ko.
 2. Dans `_data/profil.yml`, écris son nom exact : `photo: "lio-perez.jpg"`.
-
-## Ajouter ou mettre à jour mon CV
-
-1. Dépose le PDF dans `assets/cv` avec **Add file** et **Upload files**.
-2. Dans `_data/profil.yml`, écris son nom exact : `cv: "CV-Lio-Perez.pdf"`.
-
-Le bouton « Demander mon CV » devient alors « Télécharger mon CV ». Pour une mise à jour, dépose un nouveau PDF portant le même nom.
 
 ## Ajouter mon LinkedIn
 
@@ -83,10 +76,9 @@ Dans `_data/profil.yml`, colle l'adresse complète : `linkedin: "https://www.lin
 ```
   - image: /assets/projets/nom-du-projet/07-affiche.jpg
     legende: "Affiche finale"
-    largeur: moitie
 ```
 
-`largeur` peut valoir `pleine`, `moitie` ou `tiers`. Pour **remplacer** une image, dépose un fichier portant exactement le même nom.
+Pour **remplacer** une image, dépose un fichier portant exactement le même nom.
 
 Un encadré « Visuel à venir » disparaît quand tu supprimes sa ligne sous `a_venir:`. Si tu supprimes la dernière, supprime aussi `a_venir:`.
 
@@ -97,7 +89,7 @@ Un encadré « Visuel à venir » disparaît quand tu supprimes sa ligne sous `a
 3. Nomme-le par exemple `mon-projet.md`, sans accent ni espace. Ce nom devient l'adresse de la page.
 4. Colle le modèle, remplis-le et enregistre.
 
-Le projet apparaît tout seul dans la page Projets et dans les bons filtres. Le numéro `ordre` choisit sa place. La ligne `selection` l'affiche sur l'accueil : la mise en page est prévue pour six projets, donc retire-la d'un autre.
+Le projet apparaît tout seul dans la page Projets et dans les bons filtres. Le numéro `ordre` choisit sa place. La ligne `selection`, de 1 à 10, l'affiche sur l'accueil.
 
 Pour supprimer un projet, ouvre son fichier et choisis **Delete file** dans le menu **…**.
 
@@ -121,8 +113,7 @@ Une croix rouge apparaît à côté du dernier changement sur la page d'accueil 
 ## Ce qu'il reste à compléter
 
 - [ ] Ta photo
-- [ ] Ton CV en PDF
-- [ ] L'Alsace en mouvement : les trois animations, ton rôle et le résultat
+- [ ] L'Alsace en mouvement : le cinémagraphe, la parallaxe, ton rôle et le résultat
 - [ ] Le guide de la rentrée : les visuels du livret
 - [ ] Réveiller les réseaux de MMI : les visuels et ta part précise dans le groupe
 - [ ] L'Îlot : les vidéos et le logo animé, une fois validés par l'association

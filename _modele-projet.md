@@ -16,10 +16,8 @@ couverture_texte: ["Premiers mots", "seconds mots"]
 # galerie:
 #   - image: 01-image.webp
 #     legende: "Ce que l'on voit"
-#     largeur: pleine
 #   - image: 02-image.webp
 #     legende: "Ce que l'on voit"
-#     largeur: moitie
 ---
 
 ## Contexte et objectif

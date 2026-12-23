@@ -2,6 +2,8 @@
 titre: "Cartes de visite Routens"
 resume: "Une nouvelle carte de visite pour une enseigne de vélos, du croquis au choix de l’imprimeur."
 ordre: 3
+selection: 3
+couverture: /assets/projets/carte-de-visite-routens/vignette.webp
 annee: "2025"
 cadre: "Stage chez Cycles Routens"
 themes: [Graphisme, Communication]
@@ -10,29 +12,17 @@ competences:
   - "InDesign et Canva Pro"
   - "Préparation à l’impression"
   - "Choix d’un prestataire"
-selection: 2
-couverture: /assets/projets/carte-de-visite-routens/00-couverture.webp
 galerie:
   - image: /assets/projets/carte-de-visite-routens/01-recto.webp
     legende: "Recto"
-    largeur: moitie
-    taille: 1600x1047
   - image: /assets/projets/carte-de-visite-routens/02-verso.webp
     legende: "Verso, version générique"
-    largeur: moitie
-    taille: 1600x1047
   - image: /assets/projets/carte-de-visite-routens/03-piste-photo.webp
     legende: "Piste écartée : la photo"
-    largeur: moitie
-    taille: 1600x915
   - image: /assets/projets/carte-de-visite-routens/04-piste-roue.webp
     legende: "Piste écartée : la roue"
-    largeur: moitie
-    taille: 1600x915
   - image: /assets/projets/carte-de-visite-routens/05-croquis.webp
     legende: "Croquis de départ"
-    largeur: moitie
-    taille: 1131x1600
 ---
 
 ## Contexte et objectif

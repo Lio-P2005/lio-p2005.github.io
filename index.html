@@ -3,29 +3,21 @@ layout: default
 ---
 {% assign p = site.data.profil %}{% assign a = site.data.a_propos %}{% assign tx = site.data.textes %}
 <section class="hero cadre">
-  <h1>{{ p.prenom }} {{ p.nom }}</h1>
-  <div class="hero-texte">
-    <p class="accroche">{{ p.accroche }}</p>
-    <div>
-      <p>{{ p.intro }}</p>
-      <p class="actions"><a class="bouton" href="{{ '/projets/' | relative_url }}">Découvrir mes projets</a> <a class="lien" href="#parcours">Mon parcours</a> <a class="lien" href="#contact">Me contacter</a></p>
-    </div>
-  </div>
-  <div class="planche">
-    {% for v in tx.accueil_visuels %}{% case v.format %}{% when 'large' %}{% assign r = 1.7778 %}{% when 'portrait' %}{% assign r = 0.7071 %}{% else %}{% assign r = 1.5 %}{% endcase %}<a href="{{ v.projet | replace: '_projets/', '/projets/' | replace: '.md', '/' | relative_url }}" style="--r:{{ r }}"><img src="{{ v.image | relative_url }}" alt="{{ v.description | escape }}"{% if forloop.first %} fetchpriority="high"{% endif %}></a>
-    {% endfor %}
-  </div>
+  <h1>{{ p.titre }}</h1>
+  <p class="accroche"><a href="#a-propos">{{ p.accroche }}</a></p>
+  <p class="hero-intro">{{ p.intro }}</p>
+  <p class="actions"><a class="bouton" href="{{ '/projets/' | relative_url }}">Découvrir mes projets</a> <a class="lien" href="#parcours">Mon parcours</a> <a class="lien" href="#contact">Me contacter</a></p>
 </section>
 
-<section class="blanc" id="projets">
+<section class="section-projets" id="projets">
   <div class="cadre">
-    <div class="section-tete">
-      <p class="mono">01 / Projets</p>
-      <h2>{{ tx.selection_titre }}</h2>
+    <div class="section-tete section-ligne">
+      <div><p class="mono">01 / Projets</p>
+      <h2>{{ tx.selection_titre }}</h2></div>
       <a class="lien" href="{{ '/projets/' | relative_url }}">Voir les {{ site.projets | size }} projets</a>
     </div>
-    <div class="selection">
-      {% for i in (1..6) %}{% for pr in site.projets %}{% if pr.selection == i %}{% include projet-lien.html projet=pr large=true %}{% endif %}{% endfor %}{% endfor %}
+    <div class="catalogue">
+      {% for i in (1..10) %}{% for pr in site.projets %}{% if pr.selection == i %}{% include projet-lien.html projet=pr %}{% endif %}{% endfor %}{% endfor %}
     </div>
   </div>
 </section>

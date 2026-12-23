@@ -2,6 +2,8 @@
 titre: "Black November"
 resume: "« Routens crève ses prix ! » Une campagne d’un mois pour un magasin de vélos, déclinée de la vitrine au SMS."
 ordre: 2
+selection: 2
+couverture: /assets/projets/black-november/vignette.webp
 annee: "2025"
 cadre: "Stage chez Cycles Routens"
 themes: [Communication, Graphisme, Réseaux sociaux, Web]
@@ -11,35 +13,19 @@ competences:
   - "E-mailing avec Brevo"
   - "PrestaShop"
   - "Impression grand format"
-selection: 3
-couverture: /assets/projets/black-november/00-couverture.webp
-couverture_accueil: /assets/projets/black-november/02-devanture.webp
-cadrage: "50% 60%"
 galerie:
   - image: /assets/projets/black-november/02-devanture.webp
     legende: "Affiches en vitrine"
-    largeur: moitie
-    taille: 1200x1600
   - image: /assets/projets/black-november/04-magasin.webp
     legende: "Affiche imprimée"
-    largeur: moitie
-    taille: 1200x1600
   - image: /assets/projets/black-november/01-affiche.webp
     legende: "Affiche principale"
-    largeur: moitie
-    taille: 1132x1600
   - image: /assets/projets/black-november/06-croquis.webp
     legende: "Premières recherches sur papier"
-    largeur: moitie
-    taille: 1131x1600
   - image: /assets/projets/black-november/05-rayons.webp
     legende: "Affiches de rayon"
-    largeur: pleine
-    taille: 1600x565
   - image: /assets/projets/black-november/03-banniere.webp
     legende: "Bannière web"
-    largeur: moitie
-    taille: 1000x600
 ---
 
 ## Contexte et objectif

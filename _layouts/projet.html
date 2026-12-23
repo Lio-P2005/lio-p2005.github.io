@@ -8,24 +8,27 @@ layout: default
     <h1>{{ page.titre }}</h1>
     <p class="chapeau">{{ page.resume }}</p>
   </header>
-  <div class="cadre">{% include couverture.html projet=page vite=true %}</div>
   <div class="cadre fiche-corps">
+    <div class="fiche-image">{% include couverture.html projet=page vite=true %}</div>
+    <div class="fiche-detail">
     <dl class="infos">
       <div><dt class="mono">Année</dt><dd>{{ page.annee }}</dd></div>
       <div><dt class="mono">Cadre</dt><dd>{{ page.cadre }}</dd></div>
       {% if page.equipe and page.equipe != empty %}<div><dt class="mono">Équipe</dt><dd>{{ page.equipe }}</dd></div>{% endif %}
       {% if page.competences and page.competences != empty %}<div><dt class="mono">Compétences</dt><dd><ul class="tags">{% for c in page.competences %}<li>{{ c }}</li>{% endfor %}</ul></dd></div>{% endif %}
     </dl>
-    <div class="texte">{{ content }}{% if page.mention and page.mention != empty %}<p class="mention">{{ page.mention }}</p>{% endif %}</div>
+      <div class="texte">{{ content }}{% if page.mention and page.mention != empty %}<p class="mention">{{ page.mention }}</p>{% endif %}</div>
+    </div>
   </div>
   {% if page.audio and page.audio != empty %}<div class="cadre"><figure class="ecoute"><figcaption>{{ page.audio_titre | default: 'Écouter' }}</figcaption><audio controls preload="metadata" src="{% include chemin.html fichier=page.audio dossier='/assets/audio/' %}"></audio></figure></div>{% endif %}
   {% if page.video and page.video != empty %}{% assign idv = page.video | split: '?si=' | first | replace: 'watch?v=', '' | replace: 'shorts/', '' | replace: 'embed/', '' | split: '/' | last | split: '&' | first | split: '?' | first %}<div class="cadre"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ idv | strip }}" title="Vidéo : {{ page.titre }}" loading="lazy" allowfullscreen></iframe></div></div>{% endif %}
+  {% if page.animations.size > 0 %}<section class="cadre animations" aria-label="Animations">{% for v in page.animations %}{% if v.fichier and v.fichier != empty %}<figure><video controls playsinline preload="none" src="{{ v.fichier | relative_url }}"{% if v.image and v.image != empty %} poster="{{ v.image | relative_url }}"{% endif %}></video><figcaption>{{ v.titre }}</figcaption></figure>{% endif %}{% endfor %}</section>{% endif %}
   {% assign nb = page.galerie.size | plus: page.a_venir.size %}{% if nb > 0 %}<section class="cadre galerie" aria-label="Visuels du projet">
-    {% for g in page.galerie %}{% if g.image and g.image != empty %}{% assign t = g.taille | split: 'x' %}<figure class="{{ g.largeur | default: 'pleine' }}">
-      <a href="{% include chemin.html fichier=g.image dossier=dossier %}" data-zoom><img src="{% include chemin.html fichier=g.image dossier=dossier %}" alt="{{ g.alt | default: g.legende | escape }}"{% if t[1] %} width="{{ t[0] }}" height="{{ t[1] }}"{% endif %} loading="lazy" decoding="async"></a>
-      {% if g.legende and g.legende != empty %}<figcaption class="mono">{{ g.legende }}</figcaption>{% endif %}
+    {% for g in page.galerie %}{% if g.image and g.image != empty %}<figure>
+      <a href="{% include chemin.html fichier=g.image dossier=dossier %}" data-zoom><img src="{% include chemin.html fichier=g.image dossier=dossier %}" alt="{{ g.legende | escape }}" loading="lazy" decoding="async"></a>
+      {% if g.legende and g.legende != empty %}<figcaption>{{ g.legende }}</figcaption>{% endif %}
     </figure>{% endif %}{% endfor %}
-    {% for v in page.a_venir %}<div class="tiers a-venir"><strong>{{ v }}</strong><span class="mono">Visuel à venir</span></div>{% endfor %}
+    {% for v in page.a_venir %}<div class="a-venir"><strong>{{ v }}</strong><span class="mono">Visuel à venir</span></div>{% endfor %}
   </section>{% endif %}
   {% assign suivant = nil %}{% assign prendre = false %}{% for pr in tous %}{% if prendre %}{% assign suivant = pr %}{% assign prendre = false %}{% endif %}{% if pr.url == page.url %}{% assign prendre = true %}{% endif %}{% endfor %}{% unless suivant %}{% assign suivant = tous | first %}{% endunless %}
   <nav class="cadre suivant" aria-label="Projet suivant"><a href="{{ suivant.url | relative_url }}"><span class="mono">Projet suivant</span><span>{{ suivant.titre }}</span></a></nav>

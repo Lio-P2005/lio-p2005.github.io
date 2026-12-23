@@ -14,13 +14,6 @@ media:
     extensions: [jpg, jpeg, png, webp]
     rename: safe
     maxsize: 5MB
-  - name: cv
-    label: Mon CV
-    input: assets/cv
-    output: /assets/cv
-    extensions: [pdf]
-    rename: safe
-    maxsize: 10MB
   - name: certificats
     label: Logos et justificatifs
     input: assets/certifications
@@ -35,6 +28,13 @@ media:
     extensions: [mp3]
     rename: safe
     maxsize: 10MB
+  - name: videos
+    label: Animations
+    input: assets/videos
+    output: /assets/videos
+    extensions: [mp4]
+    rename: safe
+    maxsize: 15MB
 
 settings:
   content:
@@ -75,8 +75,8 @@ content:
       - name: selection
         label: Place sur l'accueil
         type: number
-        options: { min: 1, max: 6 }
-        description: De 1 à 6. Laisse vide si le projet ne doit pas être sur l'accueil.
+        options: { min: 1, max: 10 }
+        description: De 1 à 10. Laisse vide si le projet ne doit pas être sur l'accueil.
       - name: annee
         label: Année
         type: string
@@ -105,27 +105,11 @@ content:
         label: Image de couverture
         type: image
         options: { media: images }
-        description: Sans image, le site affiche les mots de couverture ci-dessous.
+        description: Format paysage 4:3 de préférence. Sans image, le site affiche les mots ci-dessous.
       - name: couverture_texte
         label: Mots de couverture
         type: string
         list: { max: 2 }
-      - name: couverture_accueil
-        label: Autre image pour l'accueil
-        type: image
-        options: { media: images }
-        description: Facultatif. Laisse vide pour garder la même image.
-      - name: cadrage
-        label: Partie de l'image à garder
-        type: select
-        options:
-          placeholder: Le centre
-          values:
-            - { value: "0% 50%", label: La gauche }
-            - { value: "100% 50%", label: La droite }
-            - { value: "50% 0%", label: Le haut }
-            - { value: "50% 60%", label: Un peu plus bas que le centre }
-            - { value: "50% 100%", label: Le bas }
       - name: body
         label: Texte du projet
         type: rich-text
@@ -144,23 +128,20 @@ content:
           - name: legende
             label: Légende
             type: string
-          - name: largeur
-            label: Largeur
-            type: select
-            default: moitie
-            options:
-              values:
-                - { value: pleine, label: Toute la largeur }
-                - { value: moitie, label: La moitié }
-                - { value: tiers, label: Un tiers }
-          - name: taille
-            type: string
-            hidden: true
       - name: a_venir
         label: Visuels à venir
         type: string
         list: true
         description: Chaque ligne affiche un encadré « Visuel à venir ». Retire la ligne quand le visuel est ajouté.
+      - name: animations
+        label: Animations
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{index}. {titre}" }
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: fichier, label: Fichier MP4, type: file, required: true, options: { media: videos } }
+          - { name: image, label: Image affichée avant lecture, type: image, options: { media: images } }
       - name: video
         label: Lien YouTube
         type: string
@@ -177,18 +158,16 @@ content:
         type: string
 
   - name: profil
-    label: Coordonnées, photo et CV
+    label: Coordonnées et photo
     type: file
     path: _data/profil.yml
     operations: false
     fields:
-      - { name: prenom, label: Prénom, type: string, required: true }
-      - { name: nom, label: Nom, type: string, required: true }
-      - { name: accroche, label: Accroche, type: string, required: true }
+      - { name: titre, label: Grand titre de l'accueil, type: string, required: true }
+      - { name: accroche, label: Phrase sous le titre (mène à À propos), type: string, required: true }
       - { name: intro, label: Introduction, type: text, required: true }
       - { name: disponibilite, label: Disponibilité, type: string }
       - { name: photo, label: Ma photo, type: image, options: { media: photo } }
-      - { name: cv, label: Mon CV en PDF, type: file, options: { media: cv } }
       - { name: email, label: E-mail, type: string, required: true }
       - { name: telephone, label: Téléphone affiché, type: string, required: true }
       - { name: telephone_lien, label: Téléphone pour l'appel, type: string, required: true, description: "Le même numéro, sans espace, avec +33 à la place du premier 0." }
@@ -208,28 +187,11 @@ content:
       - { name: interets, label: Centres d'intérêt, type: rich-text, options: { media: false } }
 
   - name: textes
-    label: Accueil et titres
+    label: Titres des parties
     type: file
     path: _data/textes.yml
     operations: false
     fields:
-      - name: accueil_visuels
-        label: Les trois images en haut de l'accueil
-        type: object
-        list: { min: 3, max: 3 }
-        fields:
-          - { name: image, label: Image, type: image, required: true, options: { media: images } }
-          - { name: description, label: Description de l'image, type: string, required: true }
-          - { name: projet, label: Projet ouvert au clic, type: reference, required: true, options: { collection: projets, label: "{titre}", search: titre } }
-          - name: format
-            label: Format
-            type: select
-            required: true
-            options:
-              values:
-                - { value: large, label: Large }
-                - { value: paysage, label: Paysage }
-                - { value: portrait, label: Portrait }
       - { name: selection_titre, label: Titre de la sélection, type: string, required: true }
       - { name: projets_intro, label: Phrase de la page Projets, type: text }
       - { name: parcours_titre, label: Titre du parcours, type: string, required: true }

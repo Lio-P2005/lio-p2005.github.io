@@ -2,6 +2,7 @@
 titre: "L’Îlot"
 resume: "Donner une image et une voix à une association strasbourgeoise qui défend le logement d’abord."
 ordre: 9
+couverture: /assets/projets/association-l-ilot/vignette.webp
 annee: "2026 – 2027"
 cadre: "BUT MMI, commande d’une association"
 equipe: "Équipe de cinq"
@@ -11,20 +12,13 @@ competences:
   - "Tournage et montage"
   - "Motion design"
   - "Relation client"
-couverture: /assets/projets/association-l-ilot/01-charte.webp
 galerie:
   - image: /assets/projets/association-l-ilot/02-logo.webp
     legende: "Charte graphique, en cours de validation"
-    largeur: pleine
-    taille: 1600x1132
   - image: /assets/projets/association-l-ilot/03-couleurs.webp
     legende: "Couleurs"
-    largeur: moitie
-    taille: 1600x1132
   - image: /assets/projets/association-l-ilot/04-formes.webp
     legende: "Formes"
-    largeur: moitie
-    taille: 1600x1132
 a_venir:
   - "Vidéos de l’association"
   - "Logo animé"
