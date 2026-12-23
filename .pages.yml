@@ -75,8 +75,8 @@ content:
       - name: selection
         label: Place sur l'accueil
         type: number
-        options: { min: 1, max: 10 }
-        description: De 1 à 10. Laisse vide si le projet ne doit pas être sur l'accueil.
+        options: { min: 1, max: 8 }
+        description: De 1 à 8. Laisse vide si le projet ne doit pas être sur l'accueil.
       - name: annee
         label: Année
         type: string
@@ -167,6 +167,7 @@ content:
       - { name: accroche, label: Phrase sous le titre (mène à À propos), type: string, required: true }
       - { name: intro, label: Introduction, type: text, required: true }
       - { name: disponibilite, label: Disponibilité, type: string }
+      - { name: planche, label: Grande image de l'accueil, type: image, options: { media: photo }, description: Format paysage 3:2. Laisse vide pour ne garder que le texte. }
       - { name: photo, label: Ma photo, type: image, options: { media: photo } }
       - { name: email, label: E-mail, type: string, required: true }
       - { name: telephone, label: Téléphone affiché, type: string, required: true }

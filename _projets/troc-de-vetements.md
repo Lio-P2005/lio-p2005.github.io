@@ -2,7 +2,6 @@
 titre: "Le voyage d’un jean"
 resume: "Une animation pour un troc de vêtements : retrouver, carte en main, la route parcourue par un jean avant d’arriver dans l’armoire."
 ordre: 7
-selection: 9
 couverture: /assets/projets/troc-de-vetements/vignette.webp
 annee: "2025"
 cadre: "Stage au Service Info Jeunes, Mission Locale, Aubenas"

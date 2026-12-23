@@ -25,7 +25,7 @@ Trois conseils :
 
 - Les images doivent faire moins de 5 Mo, en JPG, PNG ou WebP.
 - N'efface pas une image de la bibliothèque si un projet l'utilise encore.
-- L'accueil montre jusqu'à dix projets, numérotés de 1 à 10. Une image de couverture au format paysage 4:3 rend mieux.
+- L'accueil montre jusqu'à huit projets, numérotés de 1 à 8. Une image de couverture au format paysage 4:3 rend mieux.
 
 La mise en page et les couleurs ne se changent pas ici : demande-les à Claude.
 
@@ -89,7 +89,7 @@ Un encadré « Visuel à venir » disparaît quand tu supprimes sa ligne sous `a
 3. Nomme-le par exemple `mon-projet.md`, sans accent ni espace. Ce nom devient l'adresse de la page.
 4. Colle le modèle, remplis-le et enregistre.
 
-Le projet apparaît tout seul dans la page Projets et dans les bons filtres. Le numéro `ordre` choisit sa place. La ligne `selection`, de 1 à 10, l'affiche sur l'accueil.
+Le projet apparaît tout seul dans la page Projets et dans les bons filtres. Le numéro `ordre` choisit sa place. La ligne `selection`, de 1 à 8, l'affiche sur l'accueil.
 
 Pour supprimer un projet, ouvre son fichier et choisis **Delete file** dans le menu **…**.
 

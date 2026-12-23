@@ -2,8 +2,10 @@
 <a class="projet" href="{{ pr.url | relative_url }}" data-cat="{{ pr.themes | join: '|' }}">
   {% include couverture.html projet=pr %}
   <span class="projet-corps">
-    <span class="projet-titre">{{ pr.titre }}</span>
+    <span><span class="projet-titre">{{ pr.titre }}</span>
+    <span class="projet-cadre">{{ pr.cadre | split: "," | first }}{% if pr.annee and pr.annee != empty %} · {{ pr.annee }}{% endif %}</span></span>
     <span class="projet-resume">{{ pr.resume }}</span>
+    <span class="projet-tags">{% for t in pr.themes limit: 2 %}<span>{{ t }}</span>{% endfor %}</span>
     <span class="projet-voir">Voir le projet <span aria-hidden="true">→</span></span>
   </span>
 </a>

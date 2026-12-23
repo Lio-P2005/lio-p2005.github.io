@@ -2,7 +2,6 @@
 titre: "Caprice de chien"
 resume: "Lancer en trente jours une boutique fictive pour chiens gâtés, du site aux e-mails de bienvenue."
 ordre: 14
-selection: 10
 couverture: /assets/projets/caprice-de-chien/vignette.webp
 annee: "2026"
 cadre: "BUT MMI, projet fictif"

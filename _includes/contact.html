@@ -1,14 +1,18 @@
 {% assign p = site.data.profil %}
-<footer class="contact" id="contact">
-  <div class="cadre">
-    <p class="mono">05 / Contact</p>
-    <h2>{{ site.data.textes.contact_titre }}</h2>
-    <p class="contact-intro">{{ p.disponibilite }} {{ site.data.textes.contact_texte }}</p>
-    <ul class="contact-liens">
-      <li><span class="mono">Téléphone</span><a href="tel:{{ p.telephone_lien }}">{{ p.telephone }}</a></li>
-      <li><span class="mono">LinkedIn</span>{% if p.linkedin and p.linkedin != empty %}<a href="{{ p.linkedin }}" rel="me noopener">Lio Perez</a>{% else %}<span>Lio Perez</span>{% endif %}</li>
-      <li><span class="mono">E-mail</span><a href="mailto:{{ p.email }}">{{ p.email }}</a></li>
-    </ul>
-    <p class="mono pied">© {{ site.time | date: "%Y" }} Lio Perez, {{ p.ville }}</p>
+<footer id="contact">
+  <div class="contact">
+    <div class="cadre contact-grille">
+      <div>
+        <p class="mono">05 / Contact</p>
+        <h2>{{ site.data.textes.contact_titre }}</h2>
+        <p>{{ p.disponibilite }} {{ site.data.textes.contact_texte }}</p>
+      </div>
+      <ul class="contact-liens">
+        <li><a href="mailto:{{ p.email }}"><span>{{ p.email }}</span><small>E-mail</small></a></li>
+        <li><a href="tel:{{ p.telephone_lien }}"><span>{{ p.telephone }}</span><small>Téléphone</small></a></li>
+        {% if p.linkedin and p.linkedin != empty %}<li><a href="{{ p.linkedin }}" rel="me noopener"><span>Lio Perez</span><small>LinkedIn</small></a></li>{% endif %}
+      </ul>
+    </div>
   </div>
+  <div class="pied"><p class="cadre mono">© {{ site.time | date: "%Y" }} Lio Perez, {{ p.ville }}</p></div>
 </footer>

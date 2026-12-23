@@ -2,22 +2,26 @@
 layout: default
 ---
 {% assign p = site.data.profil %}{% assign a = site.data.a_propos %}{% assign tx = site.data.textes %}
-<section class="hero cadre">
-  <h1>{{ p.titre }}</h1>
-  <p class="accroche"><a href="#a-propos">{{ p.accroche }}</a></p>
-  <p class="hero-intro">{{ p.intro }}</p>
-  <p class="actions"><a class="bouton" href="{{ '/projets/' | relative_url }}">Découvrir mes projets</a> <a class="lien" href="#parcours">Mon parcours</a> <a class="lien" href="#contact">Me contacter</a></p>
+<section class="hero">
+  <div class="cadre hero-grille{% unless p.planche and p.planche != empty %} seul{% endunless %}">
+    <div>
+      <h1>{{ p.titre }}</h1>
+      <p class="accroche"><a href="#a-propos">{{ p.accroche }}</a></p>
+      <p class="hero-intro">{{ p.intro }}</p>
+      <p class="actions"><a class="bouton" href="#projets">Découvrir mes projets</a> <a class="bouton contour" href="#contact">Me contacter</a></p>
+    </div>
+    {% if p.planche and p.planche != empty %}<img class="planche" src="{% include chemin.html fichier=p.planche dossier='/assets/photo/' %}" alt="Planche de visuels créés par Lio Perez" width="1200" height="800" fetchpriority="high">{% endif %}
+  </div>
 </section>
 
-<section class="section-projets" id="projets">
+<section id="projets">
   <div class="cadre">
-    <div class="section-tete section-ligne">
-      <div><p class="mono">01 / Projets</p>
-      <h2>{{ tx.selection_titre }}</h2></div>
+    <div class="section-ligne">
+      <div><p class="mono">01 / Projets</p><h2>{{ tx.selection_titre }}</h2></div>
       <a class="lien" href="{{ '/projets/' | relative_url }}">Voir les {{ site.projets | size }} projets</a>
     </div>
     <div class="catalogue">
-      {% for i in (1..10) %}{% for pr in site.projets %}{% if pr.selection == i %}{% include projet-lien.html projet=pr %}{% endif %}{% endfor %}{% endfor %}
+      {% for i in (1..8) %}{% for pr in site.projets %}{% if pr.selection == i %}{% include projet-lien.html projet=pr %}{% endif %}{% endfor %}{% endfor %}
     </div>
   </div>
 </section>
@@ -26,18 +30,20 @@ layout: default
   <div class="cadre a-propos">
     <div>
       <p class="mono">02 / À propos</p>
+      <h2>{{ a.titre }}</h2>
       <div class="portrait">{% if p.photo and p.photo != empty %}<img src="{% include chemin.html fichier=p.photo dossier='/assets/' %}" alt="Portrait de Lio Perez" loading="lazy">{% else %}<span class="mono">Photo à venir</span>{% endif %}</div>
     </div>
     <div class="recit">
-      <h2>{{ a.titre }}</h2>
       {% for par in a.paragraphes %}<p>{{ par }}</p>{% endfor %}
+      <ul class="pastilles" aria-label="Domaines">{% for f in site.data.filtres %}<li>{{ f }}</li>{% endfor %}</ul>
     </div>
   </div>
 </section>
 
 <section class="blanc" id="parcours">
   <div class="cadre">
-    <div class="section-tete"><p class="mono">03 / Parcours</p><h2>{{ tx.parcours_titre }}</h2></div>
+    <p class="mono">03 / Parcours</p>
+    <h2>{{ tx.parcours_titre }}</h2>
     <div class="route">
       <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14H165C225 14 200 86 262 86H420C480 86 440 14 505 14H1000" /></svg>
       <ol>
@@ -49,22 +55,28 @@ layout: default
 
 <section id="competences">
   <div class="cadre">
-    <div class="section-tete"><p class="mono">04 / Compétences</p><h2>{{ tx.competences_titre }}</h2></div>
-    <dl class="outils">
-      {% for f in site.data.competences %}<div><dt>{{ f.famille }}</dt><dd><ul>{% for o in f.outils %}<li>{{ o }}</li>{% endfor %}</ul>{% if f.note and f.note != empty %}<p>{{ f.note }}</p>{% endif %}</dd></div>{% endfor %}
-    </dl>
-    <div class="deux">
+    <p class="mono">04 / Compétences</p>
+    <h2>{{ tx.competences_titre }}</h2>
+    <div class="trio">
+      <div>
+        <h3>Outils</h3>
+        {% for f in site.data.competences %}<p class="famille">{{ f.famille }}</p>
+        <ul class="outils">{% for o in f.outils %}<li>{{ o }}</li>{% endfor %}</ul>{% endfor %}
+      </div>
       <div id="langues">
         <h3>Langues</h3>
-        <ul class="simple">{% for l in site.data.langues %}<li><strong>{{ l.langue }}</strong><span>{{ l.niveau }}</span></li>{% endfor %}</ul>
+        <ul class="reperes">{% for l in site.data.langues %}<li><strong>{{ l.langue }}</strong><span>{{ l.niveau }}</span></li>{% endfor %}</ul>
       </div>
       <div id="certifications">
         <h3>Certifications</h3>
-        <ul class="simple certifs">{% for c in site.data.certifications %}<li>
-          <strong>{% if c.logo and c.logo != empty %}<img src="{% include chemin.html fichier=c.logo dossier='/assets/certifications/' %}" alt="" loading="lazy">{% endif %}{{ c.nom }}</strong>
+        <ul class="reperes">{% for c in site.data.certifications %}<li>
+          {% if c.logo and c.logo != empty %}<img src="{% include chemin.html fichier=c.logo dossier='/assets/certifications/' %}" alt="" loading="lazy">{% endif %}<strong>{{ c.nom }}</strong>
           <span>{{ c.detail }}{% if c.justificatif and c.justificatif != empty %} <a class="lien" href="{% include chemin.html fichier=c.justificatif dossier='/assets/certifications/' %}">Voir le justificatif</a>{% endif %}</span></li>{% endfor %}</ul>
       </div>
     </div>
-    <div class="interets"><h3>{{ a.interets_titre }}</h3><div>{{ a.interets | markdownify }}</div></div>
+    <div class="notes">
+      {% for f in site.data.competences %}{% if f.note and f.note != empty %}<div><h3>{{ f.famille }}</h3><p>{{ f.note }}</p></div>{% endif %}{% endfor %}
+      <div><h3>{{ a.interets_titre }}</h3>{{ a.interets | markdownify }}</div>
+    </div>
   </div>
 </section>
