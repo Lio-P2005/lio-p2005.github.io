@@ -1,25 +1,15 @@
-# Tes informations personnelles. Modifie le texte entre les guillemets, puis enregistre.
-
-prenom: "Lio"
-nom: "Perez"
-accroche: "Des idées qui finissent par exister."
-intro: "Étudiante en 3e année de BUT MMI après un BTS Communication, je crée des contenus print, web et vidéo, de la stratégie à la publication."
-disponibilite: "Je cherche un stage de 14 semaines à partir du 22 mars 2027."
-
-email: "liolefebvreperez@gmail.com"
-telephone: "07 68 11 53 30"
-telephone_lien: "+33768115330"
-ville: "Haguenau, Alsace"
-
-# Colle ici l'adresse complète de ton profil LinkedIn, par exemple "https://www.linkedin.com/in/..."
-linkedin: "https://www.linkedin.com/in/lio-perez-2713972ba/"
-
-# Dépose ton CV en PDF dans assets/cv, puis écris son nom ici, par exemple "CV-Lio-Perez.pdf"
-# Tant que c'est vide, le bouton propose de demander le CV par e-mail.
-cv: ""
-
-# Dépose ta photo dans assets, puis écris son nom ici, par exemple "lio-perez.jpg"
+prenom: Mon
+nom: Portfolio
+accroche: En savoir plus sur moi
+intro: >-
+  Étudiante en 3e année de BUT MMI après un BTS Communication, je crée des
+  contenus print, web et vidéo, de la stratégie à la publication.
+disponibilite: Je cherche un stage de 14 semaines à partir du 22 mars 2027.
 photo: ""
-
-# Texte utilisé par Google et par les aperçus de liens
-description: "Portfolio de Lio Perez, étudiante en BUT MMI : communication, graphisme, réseaux sociaux, audiovisuel et UX. En recherche d’un stage à partir de mars 2027."
+cv: ""
+email: liolefebvreperez@gmail.com
+telephone: 07 68 11 53 30
+telephone_lien: "+33768115330"
+linkedin: https://www.linkedin.com/in/lio-perez-2713972ba/
+ville: Haguenau, Alsace
+description: "Portfolio de Lio Perez, étudiante en BUT MMI\_: communication, graphisme, réseaux sociaux, audiovisuel et UX. En recherche d’un stage à partir de mars 2027."
