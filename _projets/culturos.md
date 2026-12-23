@@ -3,10 +3,9 @@ titre: Culturos
 resume: "Un burger par région, de fausses excuses, un jeu de l’oie\_: une série d’exercices pour apprendre à avoir des idées, et à les défendre."
 ordre: 5
 selection: 5
-couverture: /assets/projets/culturos/vignette.webp
 annee: 2024 – 2026
 cadre: BTS Communication
-equipe: En équipe
+equipe: Seul / En équipe
 themes:
   - Communication
   - Graphisme
@@ -16,6 +15,7 @@ competences:
   - Culture publicitaire
   - Conception de jeu
   - Travail en équipe
+couverture: /assets/projets/culturos/vignette.webp
 couverture_texte: []
 galerie:
   - image: /assets/projets/culturos/02-mclocal-affiches.webp
@@ -33,6 +33,7 @@ galerie:
   - image: /assets/projets/culturos/09-saint-valentin.webp
     legende: Campagnes de Saint-Valentin
 a_venir: []
+animations: []
 video: https://youtu.be/CqBYR46xETQ
 mention: >-
   Projets d’école, sans lien avec les marques citées. Une partie des visuels
