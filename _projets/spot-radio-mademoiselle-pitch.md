@@ -1,6 +1,6 @@
 ---
 titre: "Le grand frère"
-resume: "Trente secondes de radio pour SOS Villages d’Enfants, créées pour le concours Mademoiselle Pitch."
+resume: "Un spot radio pour SOS Villages d’Enfants, créé pour le concours Mademoiselle Pitch."
 ordre: 8
 selection: 8
 couverture: /assets/projets/spot-radio-mademoiselle-pitch/vignette.webp
@@ -13,8 +13,8 @@ competences:
   - "Conception sonore"
   - "Concept créatif"
   - "Pitch"
-audio: /assets/audio/spot-radio-mademoiselle-pitch.mp3
-audio_titre: "Écouter le spot, 30 secondes"
+audio: /assets/audio/spot-radio-le-grand-frere.mp3
+audio_titre: "Écouter le spot"
 galerie:
   - image: /assets/projets/spot-radio-mademoiselle-pitch/01-carte-postale.webp
     legende: "Carte postale"
@@ -38,4 +38,4 @@ La cour, la cloche et la guitare racontent l’histoire autant que les voix. Le 
 
 ## Résultat
 
-Un spot de 30 secondes, un concept board, une carte postale et une vignette, préparés pour le concours.
+Un spot radio, un concept board, une carte postale et une vignette, préparés pour le concours.

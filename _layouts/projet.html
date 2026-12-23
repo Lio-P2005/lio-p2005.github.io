@@ -17,10 +17,10 @@ layout: default
       {% if page.equipe and page.equipe != empty %}<div><dt class="mono">Équipe</dt><dd>{{ page.equipe }}</dd></div>{% endif %}
       {% if page.competences and page.competences != empty %}<div><dt class="mono">Compétences</dt><dd><ul class="tags">{% for c in page.competences %}<li>{{ c }}</li>{% endfor %}</ul></dd></div>{% endif %}
     </dl>
+      {% if page.audio and page.audio != empty %}<figure class="ecoute"><figcaption>{{ page.audio_titre | default: 'Écouter' }}</figcaption><audio controls preload="metadata" src="{% include chemin.html fichier=page.audio dossier='/assets/audio/' %}"></audio></figure>{% endif %}
       <div class="texte">{{ content }}{% if page.mention and page.mention != empty %}<p class="mention">{{ page.mention }}</p>{% endif %}</div>
     </div>
   </div>
-  {% if page.audio and page.audio != empty %}<div class="cadre"><figure class="ecoute"><figcaption>{{ page.audio_titre | default: 'Écouter' }}</figcaption><audio controls preload="metadata" src="{% include chemin.html fichier=page.audio dossier='/assets/audio/' %}"></audio></figure></div>{% endif %}
   {% if page.video and page.video != empty %}{% assign idv = page.video | split: '?si=' | first | replace: 'watch?v=', '' | replace: 'shorts/', '' | replace: 'embed/', '' | split: '/' | last | split: '&' | first | split: '?' | first %}<div class="cadre"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ idv | strip }}" title="Vidéo : {{ page.titre }}" loading="lazy" allowfullscreen></iframe></div></div>{% endif %}
   {% if page.animations.size > 0 %}<section class="cadre animations" aria-label="Animations">{% for v in page.animations %}{% if v.fichier and v.fichier != empty %}<figure><video controls playsinline preload="none" src="{{ v.fichier | relative_url }}"{% if v.image and v.image != empty %} poster="{{ v.image | relative_url }}"{% endif %}></video><figcaption>{{ v.titre }}</figcaption></figure>{% endif %}{% endfor %}</section>{% endif %}
   {% assign nb = page.galerie.size | plus: page.a_venir.size %}{% if nb > 0 %}<section class="cadre galerie" aria-label="Visuels du projet">
