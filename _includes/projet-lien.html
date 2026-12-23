@@ -1,0 +1,7 @@
+{% assign pr = include.projet %}
+<a class="projet" href="{{ pr.url | relative_url }}" data-cat="{{ pr.themes | join: '|' }}">
+  {% include couverture.html projet=pr large=include.large %}
+  <span class="projet-titre">{{ pr.titre }}</span>
+  <span class="projet-resume">{{ pr.resume }}</span>
+  <span class="mono">{{ pr.annee }} / {{ pr.themes | join: ', ' }}</span>
+</a>

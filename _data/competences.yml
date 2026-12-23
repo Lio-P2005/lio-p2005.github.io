@@ -1,0 +1,11 @@
+# Tes outils, rangés par famille. Ajoute ou retire un outil entre les crochets, séparé par une virgule.
+
+- famille: "Design et audiovisuel"
+  outils: ["Illustrator", "Photoshop", "InDesign", "After Effects", "Premiere Pro", "Canva", "CapCut"]
+- famille: "Web et UX"
+  outils: ["Figma", "WordPress", "PrestaShop"]
+- famille: "Organisation"
+  outils: ["Trello", "Excel", "Google Drive", "Google Docs"]
+- famille: "Intelligence artificielle"
+  outils: ["Claude", "ChatGPT", "Gemini"]
+  note: "Pour chercher des idées, relire un texte ou avancer sur un projet créatif. Les choix restent les miens."

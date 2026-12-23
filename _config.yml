@@ -1,0 +1,26 @@
+# Réglages techniques du site. En principe, il n'y a rien à changer ici.
+# Pour les textes et les coordonnées : dossier _data. Pour les projets : dossier _projets.
+title: Lio Perez
+url: https://lio-p2005.github.io
+baseurl: ""
+lang: fr
+markdown: kramdown
+permalink: pretty
+
+collections:
+  projets:
+    output: true
+    permalink: /projets/:name/
+
+defaults:
+  - scope: { path: "", type: projets }
+    values: { layout: projet }
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - _modele-projet.md
+  - Gemfile
+  - Gemfile.lock

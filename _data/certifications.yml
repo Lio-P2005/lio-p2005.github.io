@@ -1,0 +1,15 @@
+# Copie un bloc entier pour ajouter une certification.
+# logo et justificatif : dépose le fichier dans assets/certifications, puis écris son nom entre les guillemets.
+
+- nom: "Pix"
+  detail: "Compétences numériques"
+  logo: ""
+  justificatif: ""
+- nom: "Youthpass"
+  detail: "Volontariat européen"
+  logo: ""
+  justificatif: ""
+- nom: "Opquast"
+  detail: "Qualité web, prévue entre janvier et mars 2027"
+  logo: ""
+  justificatif: ""

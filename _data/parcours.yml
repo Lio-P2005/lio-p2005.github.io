@@ -1,0 +1,15 @@
+# Ton parcours, dans l'ordre. Copie un bloc entier pour ajouter une étape.
+
+- annee: "2023"
+  titre: "Bac général"
+  texte: "Spécialités cinéma et histoire-géographie, géopolitique et sciences politiques."
+- annee: "2024"
+  titre: "Le détour"
+  texte: "Université, puis réorientation avec le module Tremplin. Volontariats en Sicile, avec un podcast en anglais, et en Croatie, avec une vidéo et du street marketing."
+  detour: true
+- annee: "2024 – 2026"
+  titre: "BTS Communication"
+  texte: "Lycée Aristide Bergès, à Grenoble. Deux stages : au Service Info Jeunes d’Aubenas et chez Cycles Routens."
+- annee: "2026 – 2027"
+  titre: "BUT MMI, 3e année"
+  texte: "IUT de Haguenau, parcours stratégie de communication et design d’expérience."

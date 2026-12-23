@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+{% assign p = site.data.profil %}
+{% capture titre %}{% if page.titre_seo %}{{ page.titre_seo }}{% elsif page.titre %}{{ page.titre }} | Lio Perez{% else %}Lio Perez | Portfolio communication et création{% endif %}{% endcapture %}
+{% assign desc = page.resume | default: page.description | default: p.description | strip_html | strip_newlines %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ titre }}</title>
+<meta name="description" content="{{ desc | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if page.url == "/404.html" %}<meta name="robots" content="noindex">{% endif %}
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="{{ titre | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/partage.jpg' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F5F3EF">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preload" href="{{ '/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+{% if page.url == "/" %}<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Lio Perez","url":"{{ '/' | absolute_url }}","jobTitle":"Étudiante en communication et création numérique","email":"mailto:{{ p.email }}"{% if p.linkedin != "" %},"sameAs":["{{ p.linkedin }}"]{% endif %}}
+</script>{% endif %}
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="tete">
+  <div class="cadre tete-ligne">
+    <a class="marque" href="{{ '/' | relative_url }}">Lio Perez</a>
+    <nav class="nav-large" aria-label="Navigation principale">{% include liens.html %}</nav>
+    <details class="nav-mobile">
+      <summary>Menu</summary>
+      <nav aria-label="Navigation principale">{% include liens.html %}</nav>
+    </details>
+  </div>
+</header>
+<main id="contenu">
+{{ content }}
+</main>
+{% include contact.html %}
+</body>
+</html>
