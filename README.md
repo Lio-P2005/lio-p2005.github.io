@@ -117,7 +117,6 @@ Une croix rouge apparaît à côté du dernier changement sur la page d'accueil 
 - [ ] Les réseaux sociaux du BTS COM' : une capture de la bio Instagram @btscom_berges
 - [ ] Les réseaux sociaux du BUT MMI : ta part précise dans le groupe
 - [ ] L'Îlot : le résultat final, après février 2027
-- [ ] Interview d'une chargée de communication : le lien YouTube de la vidéo, sans son nom dans le titre
 - [ ] La mallette de My Haut, Le grand frère, Culturos : ta part précise dans l'équipe
 - [ ] Le grand frère : le résultat du concours
 - [ ] Les logos et justificatifs de tes certifications

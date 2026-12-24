@@ -11,8 +11,7 @@ competences:
   - "Écoute"
   - "Vidéo"
 couverture_texte: ["Interview d’une", "chargée de com’"]
-a_venir:
-  - "Vidéo de l’interview"
+video: "https://youtu.be/Gu2vDZn4OV8"
 ---
 
 ## Contexte et objectif
