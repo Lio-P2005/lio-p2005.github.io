@@ -18,7 +18,11 @@ animations:
     fichier: /assets/videos/animation-logo-alsace.mp4
     image: /assets/projets/motion-design-alsace/01-logo.webp
   - titre: "Cinémagraphe"
+    fichier: /assets/videos/cinemagraphe-alsace.mp4
+    image: /assets/projets/motion-design-alsace/07-cinemagraphe.webp
   - titre: "Parallaxe"
+    fichier: /assets/videos/parallaxe-alsace.mp4
+    image: /assets/projets/motion-design-alsace/08-parallaxe.webp
 galerie:
   - image: /assets/projets/motion-design-alsace/03-idees.webp
     legende: "Recherche d’idées"
@@ -47,5 +51,5 @@ Le ton est chaleureux et dynamique. Les traits restent fins, comme dans le logo,
 Après l’analyse du logo, une recherche d’idées et un moodboard, j’ai dessiné un storyboard pour chaque format.
 
 - **L’animation du logo.** Le paysage apparaît, l’eau se met à onduler, la maison se construit et la nature prend vie.
-- **Le cinémagraphe.** Une rue alsacienne et ses maisons à colombages restent immobiles. Seule l’eau bouge.
-- **La parallaxe.** Le teaser enchaîne des gros plans sur les colombages, l’eau et les feuilles, puis un plan d’ensemble dont les couches se séparent pour créer de la profondeur. Le logo apparaît à la fin.
+- **Le cinémagraphe.** Une vue de Strasbourg et de ses maisons à colombages reste immobile. Seule l’eau bouge, pendant que le logo se dessine dans le ciel.
+- **La parallaxe.** Les maisons, les arbres et le texte « L’Alsace prend vie » sont séparés en plusieurs plans. Leur décalage crée de la profondeur, puis le logo apparaît.
