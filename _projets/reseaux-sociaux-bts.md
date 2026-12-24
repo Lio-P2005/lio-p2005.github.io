@@ -25,8 +25,6 @@ galerie:
     legende: "Modèles de publications utilisés par la classe"
   - image: /assets/projets/reseaux-sociaux-bts/06-metricool.webp
     legende: "Suivi du compte Instagram dans Metricool, mai 2025"
-a_venir:
-  - "Bio Instagram @btscom_berges"
 ---
 
 ## Contexte et objectif
