@@ -32,6 +32,18 @@ galerie:
     legende: Faux communiqué Burger King
   - image: /assets/projets/culturos/09-saint-valentin.webp
     legende: Campagnes de Saint-Valentin
+  - image: /assets/projets/culturos/13-regles.webp
+    legende: "Cherche ton alternance\_: règles du jeu, 5 premières pages"
+    document: /assets/projets/culturos/regles-complet.webp
+  - image: /assets/projets/culturos/10-miyazaki.webp
+    legende: "Culturos Hayao Miyazaki\_: le carrousel"
+    document: /assets/projets/culturos/miyazaki-complet.webp
+  - image: /assets/projets/culturos/11-street-art.webp
+    legende: "Culturos street art\_: le carrousel"
+    document: /assets/projets/culturos/street-art-complet.webp
+  - image: /assets/projets/culturos/12-vol-d-oeuvres.webp
+    legende: "Culturos Vol d’œuvres\_: le carrousel"
+    document: /assets/projets/culturos/vol-d-oeuvres-complet.webp
 a_venir: []
 animations: []
 video: https://youtu.be/CqBYR46xETQ
@@ -58,6 +70,12 @@ J’ai participé à ces projets seule ou en équipe, de la recherche d’idées
 **TaDuM ou tUdUm.** Une vidéo sur le son le plus reconnaissable de Netflix.
 
 **Saint-Valentin.** Une analyse de campagnes autour de la fête des amoureux.
+
+**Hayao Miyazaki.** Un carrousel Instagram sur le réalisateur japonais, ses films et celles et ceux qu’il a inspirés.
+
+**Street art.** Un carrousel sur « A Pale Blue Dot », la fresque d’Inti à Grenoble.
+
+**Vol d’œuvres.** Une enquête sur deux affiches du théâtre Les Quinconces, à Vals-les-Bains, qui détournent des œuvres d’art classiques.
 
 ## Résultat
 

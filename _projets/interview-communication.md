@@ -1,6 +1,6 @@
 ---
-titre: "Dix questions sur un métier"
-resume: "L’interview filmée d’une chargée de communication, pour comprendre son quotidien et l’avenir de sa profession."
+titre: "Interview d’une chargée de communication"
+resume: "Dix questions filmées pour comprendre son quotidien, son parcours et l’avenir de sa profession."
 ordre: 15
 annee: "2024"
 cadre: "BTS Communication"
@@ -10,7 +10,7 @@ competences:
   - "Préparation d’interview"
   - "Écoute"
   - "Vidéo"
-couverture_texte: ["Dix questions", "sur un métier"]
+couverture_texte: ["Interview d’une", "chargée de com’"]
 a_venir:
   - "Vidéo de l’interview"
 ---

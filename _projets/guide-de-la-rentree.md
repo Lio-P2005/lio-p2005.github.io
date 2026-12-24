@@ -1,20 +1,31 @@
 ---
-titre: "Le guide de la rentrée"
+titre: "Guide pour les nouveaux étudiants"
 resume: "Un livret papier de 12 pages pour les nouveaux étudiants, testé avec cinq d’entre eux avant d’être amélioré."
 ordre: 11
+couverture: /assets/projets/guide-de-la-rentree/vignette.webp
+document: /assets/projets/guide-de-la-rentree/guide-complet.webp
 annee: "2026"
-cadre: "BUT MMI, design sprint"
+cadre: "BUT MMI, UX design, design sprint"
 equipe: "Équipe de six"
 themes: [UX/UI, Communication]
 competences:
+  - "UX design"
   - "Recherche utilisateur"
   - "Tests utilisateurs"
   - "Analyse"
   - "Synthèse"
-couverture_texte: ["12 pages,", "5 testeurs"]
-a_venir:
-  - "Couverture du guide"
-  - "Pages intérieures"
+galerie:
+  - image: /assets/projets/guide-de-la-rentree/01-couverture.webp
+    legende: "Le guide complet, 12 pages"
+    document: /assets/projets/guide-de-la-rentree/guide-complet.webp
+  - image: /assets/projets/guide-de-la-rentree/02-sommaire.webp
+    legende: "Bienvenue et sommaire"
+  - image: /assets/projets/guide-de-la-rentree/03-reperes.webp
+    legende: "Scolarité et plan de l’IUT"
+  - image: /assets/projets/guide-de-la-rentree/04-acces.webp
+    legende: "Accès et outils numériques"
+  - image: /assets/projets/guide-de-la-rentree/05-sorties.webp
+    legende: "Idées de sorties"
 ---
 
 ## Contexte et objectif

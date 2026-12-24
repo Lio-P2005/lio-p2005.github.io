@@ -1,5 +1,5 @@
 ---
-titre: "Une seule voix pour Info Jeunes"
+titre: "Harmonisation de la communication du SIJ"
 resume: "Trois couleurs, des modèles prêts à remplir et un seul compte pour rendre un service jeunesse plus lisible."
 ordre: 4
 selection: 4

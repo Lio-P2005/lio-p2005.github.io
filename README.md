@@ -113,11 +113,11 @@ Une croix rouge apparaît à côté du dernier changement sur la page d'accueil 
 ## Ce qu'il reste à compléter
 
 - [ ] Ta photo
-- [ ] L'Alsace en mouvement : le cinémagraphe, la parallaxe, ton rôle et le résultat
-- [ ] Le guide de la rentrée : les visuels du livret
-- [ ] Réveiller les réseaux de MMI : les visuels et ta part précise dans le groupe
-- [ ] L'Îlot : les vidéos et le logo animé, une fois validés par l'association
-- [ ] Dix questions sur un métier : la vidéo, avec l'accord de la personne interviewée
+- [ ] L'Alsace en mouvement : les vidéos du cinémagraphe et de la parallaxe (moins de 15 Mo chacune)
+- [ ] Les réseaux sociaux du BTS COM' : une capture de la bio Instagram @btscom_berges
+- [ ] Les réseaux sociaux du BUT MMI : ta part précise dans le groupe
+- [ ] L'Îlot : le résultat final, après février 2027
+- [ ] Interview d'une chargée de communication : le lien YouTube de la vidéo, sans son nom dans le titre
 - [ ] La mallette de My Haut, Le grand frère, Culturos : ta part précise dans l'équipe
 - [ ] Le grand frère : le résultat du concours
 - [ ] Les logos et justificatifs de tes certifications

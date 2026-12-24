@@ -136,6 +136,8 @@ section h2{margin-bottom:24px}
 .fiche-corps{display:grid;grid-template-columns:5fr 7fr;gap:28px clamp(28px,4vw,60px);align-items:start;padding-bottom:clamp(36px,4vw,56px)}
 .fiche-image{position:sticky;top:84px}
 .fiche-image .couv{border-radius:var(--rayon)}
+.fiche-image a{display:block;cursor:zoom-in}
+.lire{display:inline-block;margin-top:10px;font-size:15px;text-decoration:underline;text-underline-offset:3px}
 .infos{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:16px 40px;padding-bottom:24px;margin-bottom:26px;border-bottom:1px solid var(--filet)}
 .infos div:last-child{grid-column:1/-1}
 .infos dd{margin-top:4px}
@@ -160,6 +162,7 @@ figcaption{margin-top:8px;font-size:14px;color:var(--doux);line-height:1.4}
 .a-venir{aspect-ratio:4/3;border-radius:var(--rayon);border:1px dashed #B9C3CB;padding:16px;display:flex;flex-direction:column;justify-content:space-between}
 .a-venir strong{font:700 16px/1.25 var(--titres);letter-spacing:-.015em}
 .animations{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px;margin-bottom:32px}
+.animations .a-venir{aspect-ratio:9/16}
 .animations video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:var(--ardoise);border-radius:var(--rayon)}
 .ecoute{margin:0 0 28px;background:var(--blanc);border:1px solid var(--filet);border-radius:var(--rayon);padding:14px 18px 16px;display:grid;gap:10px}
 .ecoute figcaption{margin:0;color:inherit;font:700 16px/1.25 var(--titres);letter-spacing:-.02em}
@@ -177,6 +180,9 @@ audio{width:100%}
 .zoom-actions{display:flex;gap:10px}
 .zoom button{min-height:44px;padding:0 18px;border-radius:12px;border:0;background:var(--sable);color:var(--ardoise);font:500 15px Inter,sans-serif;cursor:pointer}
 .zoom :focus-visible{outline-color:var(--glace)}
+.zoom.document[open]{display:block;overflow-y:auto;text-align:center;padding:24px 0 0}
+.zoom.document img{display:block;width:min(94vw,820px);max-height:none;margin:0 auto 24px}
+.zoom.document .zoom-actions{position:sticky;bottom:0;justify-content:center;padding:14px 0;background:rgb(29 43 54/.88)}
 
 @media(max-width:1000px){.catalogue{gap:16px 14px}.projet-corps{padding:12px 13px 14px}.projet-tags{display:none}}
 @media(max-width:900px){.galerie,.animations{grid-template-columns:repeat(3,minmax(0,1fr))}}

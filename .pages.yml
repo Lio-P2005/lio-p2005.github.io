@@ -110,6 +110,11 @@ content:
         label: Mots de couverture
         type: string
         list: { max: 2 }
+      - name: document
+        label: Document ouvert par l'image de couverture
+        type: image
+        options: { media: images }
+        description: Facultatif. Une seule image très haute, avec les pages les unes sous les autres. On la lit en faisant défiler.
       - name: body
         label: Texte du projet
         type: rich-text
@@ -128,6 +133,11 @@ content:
           - name: legende
             label: Légende
             type: string
+          - name: document
+            label: Document complet
+            type: image
+            options: { media: images }
+            description: Facultatif. Une image très haute, avec les pages les unes sous les autres, ouverte à la place de la vignette.
       - name: a_venir
         label: Visuels à venir
         type: string
@@ -140,7 +150,7 @@ content:
           collapsible: { collapsed: true, summary: "{index}. {titre}" }
         fields:
           - { name: titre, label: Titre, type: string }
-          - { name: fichier, label: Fichier MP4, type: file, required: true, options: { media: videos } }
+          - { name: fichier, label: Fichier MP4, type: file, options: { media: videos }, description: "Sans fichier, le site affiche un encadré « Vidéo à venir »." }
           - { name: image, label: Image affichée avant lecture, type: image, options: { media: images } }
       - name: video
         label: Lien YouTube

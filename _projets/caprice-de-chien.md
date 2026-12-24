@@ -1,6 +1,6 @@
 ---
 titre: "Caprice de chien"
-resume: "Lancer en trente jours une boutique fictive pour chiens gâtés, du site aux e-mails de bienvenue."
+resume: "Préparer en trente jours le lancement d’une boutique en ligne pour chiens, du site aux e-mails de bienvenue. Un projet fictif, à partir d’un cas réel."
 ordre: 14
 couverture: /assets/projets/caprice-de-chien/vignette.webp
 annee: "2026"
@@ -9,6 +9,8 @@ equipe: "Équipe de quatre"
 themes: [Web, Communication, Stratégie, Graphisme]
 competences:
   - "E-mailing avec Brevo"
+  - "SEO"
+  - "Génération d’images"
   - "Scénarios automatisés"
   - "Mesure des résultats"
   - "WordPress et WooCommerce"
@@ -27,11 +29,13 @@ galerie:
 
 ## Contexte et objectif
 
-Caprice de chien est une marque inventée. Notre équipe devait préparer le lancement de sa boutique en ligne en trente jours, avec un budget simulé de 1 500 €.
+Notre professeur a réalisé le site e-commerce de Caprice de chien. Il nous a proposé de faire le même exercice à notre tour : préparer le lancement de la boutique en ligne en trente jours, avec un budget simulé de 1 500 €.
+
+Le projet est donc fictif : nous avons fait tout le travail, mais rien n’est publié.
 
 ## Mon rôle
 
-Dans cette équipe de quatre, je me suis occupée des e-mails, de la mesure des résultats et de la présentation de la charte graphique.
+Dans cette équipe de quatre, je me suis occupée des e-mails, d’une partie du référencement naturel (SEO), de la génération des images du site, de la mesure des résultats et de la présentation de la charte graphique.
 
 ## Démarche
 
@@ -39,4 +43,4 @@ La boutique a été montée avec WordPress et WooCommerce, autour de onze produi
 
 ## Résultat
 
-Une boutique de démonstration, sa charte et ses e-mails de lancement. La marque étant fictive, le plan contient des objectifs, pas des résultats de vente.
+Une boutique de démonstration, sa charte et ses e-mails de lancement. Le projet étant fictif, le plan contient des objectifs, pas des résultats de vente.

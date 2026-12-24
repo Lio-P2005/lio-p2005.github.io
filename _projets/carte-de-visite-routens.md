@@ -11,6 +11,8 @@ competences:
   - "Identité visuelle"
   - "InDesign et Canva Pro"
   - "Préparation à l’impression"
+  - "Rédaction"
+  - "Demande de devis"
   - "Choix d’un prestataire"
 galerie:
   - image: /assets/projets/carte-de-visite-routens/01-recto.webp

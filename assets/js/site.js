@@ -42,10 +42,14 @@ if (vignettes.length) {
   let index = 0;
   const montrer = (i) => {
     index = (i + vignettes.length) % vignettes.length;
-    image.src = vignettes[index].href;
-    image.alt = vignettes[index].querySelector('img').alt;
+    const vignette = vignettes[index];
+    // Un document à plusieurs pages se lit en faisant défiler
+    boite.classList.toggle('document', vignette.dataset.zoom === 'document');
+    image.src = vignette.href;
+    image.alt = vignette.dataset.alt || vignette.querySelector('img').alt;
+    boite.scrollTop = 0;
   };
-  vignettes.forEach((v, i) => v.addEventListener('click', (e) => { e.preventDefault(); montrer(i); boite.showModal(); }));
+  vignettes.forEach((v, i) => v.addEventListener('click', (e) => { e.preventDefault(); montrer(i); boite.showModal(); boite.scrollTop = 0; }));
   boite.addEventListener('click', (e) => {
     const pas = e.target.dataset.pas;
     if (pas) montrer(index + Number(pas));

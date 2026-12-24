@@ -8,25 +8,44 @@ annee: "2026 – 2027"
 cadre: "BUT MMI"
 themes: [Audiovisuel, Graphisme]
 competences:
+  - "Concept et storyboard"
   - "Motion design"
   - "After Effects"
   - "Animation de logo"
 couverture_texte: ["L’Alsace", "en mouvement"]
-a_venir:
-  - "Cinémagraphe"
-  - "Parallaxe"
 animations:
   - titre: "Animation du logo"
     fichier: /assets/videos/animation-logo-alsace.mp4
     image: /assets/projets/motion-design-alsace/01-logo.webp
+  - titre: "Cinémagraphe"
+  - titre: "Parallaxe"
+galerie:
+  - image: /assets/projets/motion-design-alsace/03-idees.webp
+    legende: "Recherche d’idées"
+  - image: /assets/projets/motion-design-alsace/02-moodboard.webp
+    legende: "Moodboard : « L’Alsace prend vie »"
+  - image: /assets/projets/motion-design-alsace/04-storyboard-logo.webp
+    legende: "Storyboard de l’animation du logo"
+  - image: /assets/projets/motion-design-alsace/05-storyboard-cinemagraphe.webp
+    legende: "Storyboard du cinémagraphe"
+  - image: /assets/projets/motion-design-alsace/06-storyboard-parallaxe.webp
+    legende: "Storyboard du teaser en parallaxe"
 ---
 
 ## Contexte et objectif
 
 Autour d’Alsace Destination Tourisme, ce projet explore trois façons d’animer une image fixe.
 
+## Mon concept : « L’Alsace prend vie »
+
+Le logo d’Alsace Destination Tourisme réunit une maison à colombages, une forêt, des vignes, un cours d’eau et un oiseau. Mon idée : partir de ces éléments et les faire vivre un à un, avec des mouvements doux et naturels.
+
+Le ton est chaleureux et dynamique. Les traits restent fins, comme dans le logo, et les couleurs officielles sont conservées. Les trois formats sont verticaux, pour Instagram, Facebook et TikTok.
+
 ## Démarche
 
-- **L’animation de logo** donne du rythme à une identité existante.
-- **Le cinémagraphe** garde une photo immobile, à l’exception d’un seul détail.
-- **La parallaxe** sépare les plans d’une image pour créer de la profondeur.
+Après l’analyse du logo, une recherche d’idées et un moodboard, j’ai dessiné un storyboard pour chaque format.
+
+- **L’animation du logo.** Le paysage apparaît, l’eau se met à onduler, la maison se construit et la nature prend vie.
+- **Le cinémagraphe.** Une rue alsacienne et ses maisons à colombages restent immobiles. Seule l’eau bouge.
+- **La parallaxe.** Le teaser enchaîne des gros plans sur les colombages, l’eau et les feuilles, puis un plan d’ensemble dont les couches se séparent pour créer de la profondeur. Le logo apparaît à la fin.
