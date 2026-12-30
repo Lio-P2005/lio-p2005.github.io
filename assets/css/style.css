@@ -29,7 +29,7 @@ section h2{margin-bottom:24px}
 
 .tete{position:sticky;top:0;z-index:10;background:rgb(245 243 239/.92);backdrop-filter:blur(14px)}
 .tete-ligne{display:flex;align-items:center;justify-content:space-between;min-height:64px}
-.marque{display:flex;align-items:center;gap:10px;font:700 17px/1 var(--titres);letter-spacing:-.02em;text-decoration:none;padding-block:14px}
+.marque{display:flex;align-items:center;gap:10px;font:700 17px/1 var(--titres);letter-spacing:-.02em;text-decoration:none;padding-block:12px}
 .nav-large{display:flex;gap:28px}
 .nav-large a,.nav-mobile a{text-decoration:none;font-size:15px;font-weight:500;padding-block:12px}
 .nav-large a:hover,.nav-large [aria-current]{color:var(--bleu);text-decoration:underline;text-decoration-thickness:2px}
