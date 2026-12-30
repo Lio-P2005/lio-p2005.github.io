@@ -90,7 +90,7 @@ section h2{margin-bottom:24px}
 .route ol{display:grid;gap:26px}
 .route li{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:baseline}
 .route li>p{grid-column:2}
-.route .annee{font:700 16px/1.25 var(--titres);letter-spacing:-.01em;color:var(--bleu);white-space:nowrap}
+.route .annee{width:96px;text-align:center;font:700 16px/1.25 var(--titres);letter-spacing:-.01em;color:var(--bleu);white-space:nowrap}
 .route h3{margin:0 0 4px}
 .route p{font-size:15px;color:var(--doux);line-height:1.55}
 .horizon{position:relative;min-height:220px}
