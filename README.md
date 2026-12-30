@@ -112,7 +112,6 @@ Une croix rouge apparaît à côté du dernier changement sur la page d'accueil 
 
 ## Ce qu'il reste à compléter
 
-- [ ] Ta photo
 - [ ] Les réseaux sociaux du BUT MMI : ta part précise dans le groupe
 - [ ] L'Îlot : le résultat final, après février 2027
 - [ ] La mallette de My Haut, Le grand frère, Culturos : ta part précise dans l'équipe

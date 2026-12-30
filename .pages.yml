@@ -220,7 +220,6 @@ content:
       - { name: annee, label: Année, type: string, required: true }
       - { name: titre, label: Titre, type: string, required: true }
       - { name: texte, label: Texte, type: text }
-      - { name: detour, label: C'est le détour de la ligne, type: boolean }
 
   - name: competences
     label: Compétences

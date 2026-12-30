@@ -18,7 +18,7 @@
 <meta property="og:image" content="{{ '/assets/partage.jpg' | absolute_url }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F5F3EF">
-<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}?v=2" type="image/svg+xml">
 <link rel="preload" href="{{ '/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <script defer src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
@@ -30,7 +30,7 @@
 <a class="evitement" href="#contenu">Aller au contenu</a>
 <header class="tete">
   <div class="cadre tete-ligne">
-    <a class="marque" href="{{ '/' | relative_url }}">Lio Perez</a>
+    <a class="marque" href="{{ '/' | relative_url }}"><img src="{{ '/assets/monogramme.svg' | relative_url }}" alt="" width="32" height="32">Lio Perez</a>
     <nav class="nav-large" aria-label="Navigation principale">{% include liens.html %}</nav>
     <details class="nav-mobile">
       <summary>Menu</summary>
