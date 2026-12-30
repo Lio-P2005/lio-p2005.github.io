@@ -87,10 +87,10 @@ section h2{margin-bottom:24px}
 .pastilles li{background:#DCE9F3;border-radius:8px;padding:4px 10px;font-size:14px}
 
 .route{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:stretch;padding-top:8px}
-.route ol{counter-reset:etape;display:grid;gap:26px}
-.route li{counter-increment:etape;display:grid;grid-template-columns:52px minmax(0,1fr)}
-.route li>*{grid-column:2}
-.route li::before{content:counter(etape,decimal-leading-zero);grid-row:1/4;font:700 25px/1 var(--titres);letter-spacing:-.03em;padding-top:19px}
+.route ol{display:grid;gap:26px}
+.route li{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:baseline}
+.route li>p{grid-column:2}
+.route .annee{font:700 16px/1.25 var(--titres);letter-spacing:-.01em;color:var(--bleu);white-space:nowrap}
 .route h3{margin:0 0 4px}
 .route p{font-size:15px;color:var(--doux);line-height:1.55}
 .horizon{position:relative;min-height:220px}

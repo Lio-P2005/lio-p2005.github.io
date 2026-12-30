@@ -46,7 +46,7 @@ layout: default
     <h2>{{ tx.parcours_titre }}</h2>
     <div class="route">
       <ol>
-        {% for e in site.data.parcours %}<li><span class="mono">{{ e.annee }}</span><h3>{{ e.titre }}</h3><p>{{ e.texte }}</p></li>{% endfor %}
+        {% for e in site.data.parcours %}<li><span class="annee">{{ e.annee }}</span><h3>{{ e.titre }}</h3><p>{{ e.texte }}</p></li>{% endfor %}
       </ol>
       {% include horizon.html %}
     </div>
